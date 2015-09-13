@@ -1,0 +1,22 @@
+Disclaimer
+--------
+This app uses the “Companion” web API that Frontier supplies to support their Elite Dangerous iOS app. This API isn't officially supported for third-party use, so could go away at some time in the future - in which case this app will cease to work.
+
+
+Acknowledgements
+--------
+* “Elite: Dangerous” is © 1984 - 2014 Frontier Developments plc.
+* Thanks to [Cmdr Anthor](http://ed-td.space/) for the French translation.
+* Thanks to [Cmdr Koreldan](http://ed-map.eu/) for the Italian translation.
+* Thanks to Cmdr Amarok 73 for the Polish translation.
+* Thanks to [James Muscat](https://github.com/jamesremuscat) for [EDDN](https://github.com/jamesremuscat/EDDN) and to [Cmdr Anthor](https://github.com/AnthorNet) for the [stats](http://eddn-gateway.elite-markets.net/).
+* Thanks to [Andargor](https://github.com/Andargor) for the idea of using the “Companion” interface in [edce-client](https://github.com/Andargor/edce-client).
+* Uses [Sparkle](https://github.com/sparkle-project/Sparkle) by [Andy Matuschak](http://andymatuschak.org/) and the [Sparkle Project](https://github.com/sparkle-project).
+* Uses [WinSparkle](https://github.com/vslavik/winsparkle/wiki) by [Václav Slavík](https://github.com/vslavik).
+* Uses [POEditor](https://poeditor.com/) for translation management.
+
+License
+-------
+Copyright © 2015 Jonathan Harris.
+
+Licensed under the [GNU Public License (GPL)](http://www.gnu.org/licenses/gpl-2.0.html) version 2 or later.
