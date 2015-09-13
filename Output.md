@@ -1,5 +1,3 @@
-Output
---------
 This app can save a variety of data in a variety of formats:
 
 * Market data
