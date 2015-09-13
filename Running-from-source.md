@@ -1,3 +1,6 @@
+Running from source
+--------
+
 Download and extract the source code of the [latest release](https://github.com/Marginal/EDMarketConnector/releases/latest).
 
 Mac:
