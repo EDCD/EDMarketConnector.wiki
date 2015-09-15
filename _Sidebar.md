@@ -1,8 +1,8 @@
 Contents
 ========
 
-* [Home](https://github.com/Marginal/EDMarketConnector/wiki)
-* [Installation & Setup](https://github.com/Marginal/EDMarketConnector/wiki/Installation-&-Setup)
-* [Uninstall](https://github.com/Marginal/EDMarketConnector/wiki/Uninstall)
-* [Running from source](https://github.com/Marginal/EDMarketConnector/wiki/Running-from-source)
-* [Acknowledgements & License](https://github.com/Marginal/EDMarketConnector/wiki/Acknowledgements-&-License)
+* [[Home]]
+* [[Installation & Setup]]
+* [[Uninstall]]
+* [[Running from source]]
+* [[Acknowledgements & License]]
