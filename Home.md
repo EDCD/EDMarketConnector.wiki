@@ -16,3 +16,6 @@ Click on the system name to go to its [Elite: Dangerous Star Map](http://www.eds
 Click on the station name to go to its [Elite: Dangerous Database](http://eddb.io/) (“eddb”) entry in your web broswer.
 
 ![Windows screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/mac.png)
+
+[Get started!](../Installation & Setup)
+--------
