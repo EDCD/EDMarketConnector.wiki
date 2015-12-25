@@ -17,8 +17,8 @@ In more detail, EDMC looks for the folder `elite-dangerous-64` in the following 
 1. In the `Products` folder under the launcher (usually C:\Program Files (x86)\Frontier\EDLaunch\Products).
 2. In the `Elite Dangerous Horizons\Products` folder under Steam (usually C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous Horizons\Products).
 3. In the `Elite Dangerous\Products` folder under Steam (usually C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products).
-4. %PROGRAMFILES(X86)%\Frontier\Products
-5. %LOCALAPPDATA%\Frontier_Developments\Products
+4. %PROGRAMFILES(X86)%\Frontier\Products (usually C:\Program Files (x86)\Frontier\Products).
+5. %LOCALAPPDATA%\Frontier_Developments\Products (usually C:\Users\*you*\AppData\Local\Frontier_Developments\Products).
 
 EDMC expects the `elite-dangerous-64` folder to contain the file AppConfig.xml and a Logs subfolder. It stops looking once it finds an `elite-dangerous-64` folder that meets these criteria.
 
