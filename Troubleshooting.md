@@ -6,9 +6,19 @@ This issue is tracked as [Issue #43](https://github.com/Marginal/EDMarketConnect
 
 App doesn't track Systems visited
 --
-When you have the "Automatically make a log entry on entering a system" option selected, EDMC uses Elite: Dangerous' logs to track and display the systems that you visit, and to display the current system. Some people find that this doesn't work. The problem is most likely due to EDMC using the logs from a different copy of Elite: Dangerous than the copy that you're running.
+When you have the "Automatically make a log entry on entering a system" option selected, EDMC uses Elite: Dangerous' logs to track and display the systems that you visit. Some people find that this doesn't work. The problem is most likely due to EDMC using the logs from a different copy of Elite: Dangerous than the copy that you're running.
 
 When looking for the log files, EDMC assumes:
 - That you're running "Horizons" 64bit, if you have both Horizons and Season 1 installed.
 - That you're running from Steam, if you have both Steam and non-Steam versions installed.
 
+In more detail, EDMC looks for the folder `elite-dangerous-64` in the following places:
+1. In the `Products` folder under the launcher (usually C:\Program Files (x86)\Frontier\EDLaunch\Products).
+2. In the `Elite Dangerous Horizons\Products` folder under Steam (usually C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous Horizons\Products).
+3. In the `Elite Dangerous\Products` folder under Steam (usually C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products).
+4. %PROGRAMFILES(X86)%\Frontier\Products
+5. %LOCALAPPDATA%\Frontier_Developments\Products
+
+EDMC expects the `elite-dangerous-64` folder to contain the file AppConfig.xml and a Logs subfolder.
+
+If it doesn't find `elite-dangerous-64` in the above places it looks for a folder starting with `FORC-FDEV-D-1` in the same places.
