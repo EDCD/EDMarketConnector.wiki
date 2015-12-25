@@ -14,7 +14,7 @@ When looking for the log files, EDMC assumes:
 
 In more detail, EDMC looks for the folder `elite-dangerous-64` in the following places:
 
-1. In the `Products` folder under the launcher (usually in English C:\Program Files (x86)\Frontier\EDLaunch\Products).
+1. In the `Products` folder under the launcher (in English usually C:\Program Files (x86)\Frontier\EDLaunch\Products).
 2. In the `Elite Dangerous Horizons\Products` folder under Steam (usually C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous Horizons\Products).
 3. In the `Elite Dangerous\Products` folder under Steam (usually C:\Program Files (x86)\Steam\steamapps\common\Elite Dangerous\Products).
 4. %PROGRAMFILES(X86)%\Frontier\Products (usually C:\Program Files (x86)\Frontier\Products).
