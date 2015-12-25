@@ -20,6 +20,6 @@ In more detail, EDMC looks for the folder `elite-dangerous-64` in the following 
 4. %PROGRAMFILES(X86)%\Frontier\Products
 5. %LOCALAPPDATA%\Frontier_Developments\Products
 
-EDMC expects the `elite-dangerous-64` folder to contain the file AppConfig.xml and a Logs subfolder.
+EDMC expects the `elite-dangerous-64` folder to contain the file AppConfig.xml and a Logs subfolder. It stops looking once it finds an `elite-dangerous-64` folder that meets these criteria.
 
 If it doesn't find `elite-dangerous-64` in the above places it looks for a folder starting with `FORC-FDEV-D-1` in the same places.
