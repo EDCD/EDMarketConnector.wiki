@@ -21,5 +21,5 @@ Click on the station name to go to its [Elite: Dangerous Database](http://eddb.i
 ![Windows screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/win_dark.png) &nbsp; ![Mac screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/mac_dark.png)
 
 
-[Get started](Installation & Setup)
+[Get started](Installation-&-Setup)
 --------
