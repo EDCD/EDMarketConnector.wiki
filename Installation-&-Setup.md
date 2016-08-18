@@ -30,8 +30,8 @@ authenticating you will need to wait for Frontier to send you a new code.
 If you are not prompted to authenticate, but instead see the message “Error: Invalid Credentials” then choose the menu
 option EDMarketConnector → Preferences (Mac) or File → Settings (Windows) and double-check your username and password.
 
-Output
---------
+### Output
+
 This app can save a variety of data in a variety of formats:
 
 * Station data
@@ -45,8 +45,8 @@ This app can save a variety of data in a variety of formats:
 
 By default these files will be placed in your Documents folder. Since this app will create a lot of files if you use it for a while you may wish to create a separate folder for the files and tell the app to place them there.
 
-EDSM
---------
+### EDSM
+
 You can send a record of your location to [Elite: Dangerous Star Map](http://www.edsm.net/) where you can view your flight log under My&nbsp;account &rarr; Exploration&nbsp;Logs and optionally add private comments about a system.
 
 - If you're running this app on a different machine from the Elite: Dangerous game or if the option to send your flight log to EDSM is greyed-out then adjust the “E:D log file location” setting on the Configuration tab to point to the game's log files using [this info](https://support.frontier.co.uk/kb/faq.php?id=108) as a guide.
