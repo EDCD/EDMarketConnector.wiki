@@ -17,9 +17,9 @@ The user-interface is deliberately minimal - your choice of data is automaticall
 
 Click on the ship name to view its loadout and modifications on [E:D&nbsp;Shipyard](http://www.edshipyard.com) in your web browser.
 
-Click on the system name to go to its [Elite: Dangerous Star Map](http://www.edsm.net/) (“EDSM”) entry in your web broswer.
+Click on the system name to go to its [Elite: Dangerous Star Map](http://www.edsm.net/) (“EDSM”) entry in your web browser.
 
-Click on the station name to go to its [Elite: Dangerous Database](http://eddb.io/) (“eddb”) entry in your web broswer.
+Click on the station name to go to its [Elite: Dangerous Database](http://eddb.io/) (“eddb”) entry in your web browser.
 
 ![Windows screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/mac.png)
 
