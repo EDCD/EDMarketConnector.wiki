@@ -8,10 +8,11 @@ You will need to re-start EDMC for it to notice the new plugin.
 Available plugins
 --------
 * [EDMC-Inara](https://gitlab.com/mrsheepsheep/EDMC-Inara) - A simple plugin that links your [Inara](https://inara.cz/) account to EDMC.
-* [Habitable Zone](https://github.com/Marginal/HabZone) - Displays the system's "habitable-zone" when you scan the primary star.
+* [Habitable Zone](https://github.com/Marginal/HabZone) - Helpa explorers find high-value planets.
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
 * [edstats](https://github.com/strideynet/edstats-edmc-plugin/wiki) - A plugin that transmits data to [EDStats](https://edstats.isadankme.me/).
 * [edmc-chatviewer](https://github.com/WaferMouse/edmc-chatviewer/wiki) - A plugin for viewing the in-game chat.
+* [DistanceCalc](https://github.com/Thurion/DistanceCalc) - Displays the distance to up to 3 systems.
 
 More info
 --------
