@@ -2,9 +2,9 @@ Contents
 ========
 
 * [[Home]]
-* [[Installation & Setup]]
+* [[Installation &amp; Setup]]
 * [[Uninstall]]
 * [[Plugins]]
 * [[Troubleshooting]]
 * [[Running from source]]
-* [[Acknowledgements & License]]
+* [[Acknowledgements &amp; License]]
