@@ -8,7 +8,7 @@ You will need to re-start EDMC for it to notice the new plugin.
 Available plugins
 --------
 * [Habitable Zone](https://github.com/Marginal/HabZone) - Helps explorers find high-value planets.
-* [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence]) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
+* [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
 * [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
 * [edstats](https://github.com/strideynet/edstats-edmc-plugin/wiki) - A plugin that transmits data to [EDStats](https://edstats.isadankme.me/).
