@@ -12,6 +12,7 @@ Available plugins
 * [ExTool](https://github.com/ExTool/ExTool-EDMC-Plugin) - Navigation to planetary points of interest. Works in conjunction the [ExTool](http://elite.laulhere.com/ExTool/) website.
 * [CGThresholds](https://github.com/pprovart/CGThresholds) - Transmits anonymous data to [CGThresholdCalculator](https://sites.google.com/site/cgtthreshcalc) to calculate the Boundary for Reward Tiers.
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
+* [LandingPad](https://github.com/bgol/LandingPad) - Helps people to find their assigned landingpad position in starports.
 * [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
 * [edstats](https://github.com/strideynet/edstats-edmc-plugin/wiki) - A plugin that transmits data to [EDStats](https://edstats.isadankme.me/).
 * [edmc-chatviewer](https://github.com/WaferMouse/edmc-chatviewer/wiki) - A plugin for viewing the in-game chat.
