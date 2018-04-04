@@ -18,11 +18,11 @@ Usage
 --------
 The user-interface is deliberately minimal - your choice of data is automatically downloaded, transmitted and/or saved when you land at a station, jump to a system or scan a body.
 
-Click on the ship name to view its loadout on [E:D&nbsp;Shipyard](http://www.edshipyard.com) or [Coriolis](http://coriolis.io) in your web browser.
+Click on the ship name to view its loadout on [E:D&nbsp;Shipyard](http://www.edshipyard.com) (“EDSY”) or [Coriolis](https://coriolis.edcd.io) in your web browser.
 
-Click on the system name to go to its [Elite: Dangerous Star Map](http://www.edsm.net/) (“EDSM”) entry in your web browser.
+Click on the system name to view its entry in [Elite: Dangerous Database](https://eddb.io/) (“eddb”), [Elite Dangerous Star Map](https://www.edsm.net/) (“EDSM”) or [Inara](https://inara.cz) in your web browser.
 
-Click on the station name to go to its [Elite: Dangerous Database](http://eddb.io/) (“eddb”) entry in your web browser.
+Click on the station name to view its entry in [eddb](https://eddb.io/), [EDSM](https://www.edsm.net/) or [Inara](https://inara.cz) in your web browser.
 
 ![Windows screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/mac.png)
 
