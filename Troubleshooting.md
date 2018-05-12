@@ -50,3 +50,6 @@ If your configuration has been corrupted, or badly set, such that you can't run 
   `msiexec /i "X:\path\to\EDMarketConnector_win_NNN.msi" INSTALLDIR="Y:\destination\EDMarketConnector"`
 
 Future updates will also be installed to this location.
+
+### PS4 and Xbox support
+This app doesn't work with PS4 or Xbox Elite: Dangerous accounts. On these platforms the game lacks support for the API and Journal files that this app relies on.
