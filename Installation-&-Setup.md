@@ -18,7 +18,7 @@ Windows:
 
 Setup
 --------
-The first time that you run the app you are redirected to Frontier's website and prompted for your username and password. This is the same username and password combination that you use to log into the Elite: Dangerous launcher, and is required so that the Frontier servers can send the app *your* data and the data for the station that *you* are docked at.
+The first time that you run the app you are redirected to Frontier's authentication website and prompted for your username and password. This is the same username and password combination that you use to log into the Elite: Dangerous launcher, and is required so that the Frontier servers can send the app *your* data and the data for the station that *you* are docked at.
 
 ### Output
 
