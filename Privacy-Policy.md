@@ -1,5 +1,3 @@
-# Privacy Policy
-
 ## What information do we collect about you?
 
 ### Game State
