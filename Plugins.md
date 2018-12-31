@@ -9,6 +9,7 @@ Available plugins
 --------
 * [Habitable Zone](https://github.com/Marginal/HabZone) - Helps explorers find high-value planets.
 * [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
+* [EDMCJumpSpeed](https://github.com/inorton/EDMCJumpSpeed) - Shows trip distance and speed.
 * [ExTool](https://github.com/ExTool/ExTool-EDMC-Plugin) - Navigation to planetary points of interest. Works in conjunction the [ExTool](http://elite.laulhere.com/ExTool/) website.
 * [CGThresholds](https://github.com/pprovart/CGThresholds) - Transmits anonymous data to [CGThresholdCalculator](https://sites.google.com/site/cgtthreshcalc) to calculate the Boundary for Reward Tiers.
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
