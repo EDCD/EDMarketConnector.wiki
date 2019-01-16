@@ -22,7 +22,7 @@ Separately, in the course of the app automatically checking for updates we colle
 
 We temporarily record your Operating System and IP Address in our website logs for the purpose of detecting malicious usage. The information is discarded within one month.
 
-At your choice this app transmits some of your Commander details state to third-party services as follows:
+At your choice this app transmits some of your Commander details to third-party services as follows:
 
 ### EDDN
 
