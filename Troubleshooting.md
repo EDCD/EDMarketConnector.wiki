@@ -18,10 +18,9 @@ This app uses Elite: Dangerous' log files to track the systems and stations that
 The default location on Windows is typically `C:\Users\you\Saved Games\Frontier Developments\EliteDangerous` .
 
 ### Credentials settings are greyed out
-You can't edit your Username/Password or EDSM Commander Name/API Key if:
+You won't be redirected to Frontier's authentication website and can't edit your EDSM or Inara credentials if:
 - Elite: Dangerous is at the Main Menu. You will be able to edit these values once you've entered the game.
 - The last time you ran Elite: Dangerous you didn't enter the game. You will be able to edit these values once you've entered the game.
-- Your “E:D journal file location” setting is incorrect. See [above](#doesnt-auto-update-or-track-systems-visited).
 
 ### I run two instances of E:D simultaneously, but I can't run two instances of EDMC
 EDMC supports this scenario if you run the second instance of E:D in a *different* user account - e.g. using `runas` on Windows. Run the second instance of EDMC in the same user account as the second instance of E:D.
