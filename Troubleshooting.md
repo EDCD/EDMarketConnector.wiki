@@ -1,4 +1,4 @@
-### App repeatedly opens the Frontier's authentication website
+### App repeatedly opens the Frontier authentication website
 The authentication didn't complete correctly for some reason. This can be caused by:
 - Using Internet Explorer. IE is [known](https://blogs.msdn.microsoft.com/ieinternals/2011/07/13/understanding-protocols/) to be broken. Please (temporarily) set your default browser to Edge, Chrome or Firefox and retry.
 - Entering credentials for a different Cmdr - see [Error: Wrong Cmdr](#error-wrong-cmdr).
