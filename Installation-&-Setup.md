@@ -16,6 +16,22 @@ Windows:
 * Run **Elite Dangerous Market Connector** from the Start Menu or Start Screen.
 
 
+Linux with Steam Play:
+
+* Copy and paste the following into a Terminal app window:
+
+  `mkdir -p ~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved\ Games/Frontier\ Developments/Elite\ Dangerous`
+
+  and press Enter (assuming that your Steam library is in the default `~/.steam` location).
+* (Re)-start the game.
+* Follow the instructions on [running from source](https://github.com/Marginal/EDMarketConnector/wiki/Running-from-source).
+* Adjust the “E:D journal file location” setting on the Configuration tab to point to `~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous`.
+
+Linux with Wine:
+
+* Follow the above instructions for Windows.
+
+
 Setup
 --------
 The first time that you run the app while playing the game you are redirected to Frontier's authentication website and prompted for your username and password. This is the same username and password combination that you use to log into the Elite: Dangerous launcher.
