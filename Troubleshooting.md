@@ -28,8 +28,8 @@ This app uses Elite: Dangerous' log files to track the systems and stations that
 The default location is typically:
 
 - Windows: `C:\Users\you\Saved Games\Frontier Developments\Elite Dangerous`
-- Steam Play: `~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous`
-- Wine: `~/.wine/drive_c/users/you/Saved Games/Frontier Developments/Elite Dangerous`
+- Linux Steam Play: `~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous`
+- Linux Wine: `~/.wine/drive_c/users/you/Saved Games/Frontier Developments/Elite Dangerous`
 
 ### Credentials settings are greyed out
 You won't be redirected to Frontier's authentication website and can't edit your EDSM or Inara credentials if:
