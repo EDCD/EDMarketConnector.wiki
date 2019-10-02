@@ -20,6 +20,7 @@ Available plugins
 * [edstats](https://github.com/strideynet/edstats-edmc-plugin/wiki) - A plugin that transmits data to [EDStats](https://edstats.isadankme.me/).
 * [edmc-chatviewer](https://github.com/WaferMouse/edmc-chatviewer/wiki) - A plugin for viewing the in-game chat.
 * [DistanceCalc](https://github.com/Thurion/DistanceCalc) - Displays the distance to up to 3 systems.
+* [Hourly Income](https://github.com/Exynom/EDMC-HourlyIncome) - Displays your hourly income.
 
 More info
 --------
