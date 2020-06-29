@@ -31,6 +31,7 @@ Available plugins - Confirmed NOT working under Python 3.7
 
 Available plugins - Unknown Python 3.7 status
 --------
+<none> ?
 
 More info
 --------
