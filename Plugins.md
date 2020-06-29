@@ -22,7 +22,6 @@ Available plugins - Confirmed NOT working under Python 3.7
 
 Available plugins - Unknown Python 3.7 status
 --------
-* [ExTool](https://github.com/ExTool/ExTool-EDMC-Plugin) - Navigation to planetary points of interest. Works in conjunction the [ExTool](http://elite.laulhere.com/ExTool/) website.
 * [CGThresholds](https://github.com/pprovart/CGThresholds) - Transmits anonymous data to [CGThresholdCalculator](https://sites.google.com/site/cgtthreshcalc) to calculate the Boundary for Reward Tiers.
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
 * [LandingPad](https://github.com/bgol/LandingPad) - Helps people to find their assigned landingpad position in starports.
