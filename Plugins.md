@@ -13,6 +13,7 @@ Available plugins - Confirmed working under Python 3.7
 * [EDMC-Cannon](https://github.com/canonn-science/EDMC-Canonn/wiki) - keeps you up to date with Canonn News, directs you to things of interest in the game and captures data that will enable us to catalogue the mysteries of the Galaxy.
 * [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
 * [Exploration Progress](https://github.com/DlljsCodes/exploration-progress) - Allows explorer players to see their progress from one star system to another.
+* [EDMCJumpSpeed](https://github.com/inorton/EDMCJumpSpeed) - Shows trip distance and speed.
 
 
 Available plugins - Confirmed NOT working under Python 3.7
@@ -20,7 +21,6 @@ Available plugins - Confirmed NOT working under Python 3.7
 
 Available plugins - Unknown Python 3.7 status
 --------
-* [EDMCJumpSpeed](https://github.com/inorton/EDMCJumpSpeed) - Shows trip distance and speed.
 * [Hourly Income](https://github.com/Exynom/EDMC-HourlyIncome) - Displays your hourly income.
 * [ExTool](https://github.com/ExTool/ExTool-EDMC-Plugin) - Navigation to planetary points of interest. Works in conjunction the [ExTool](http://elite.laulhere.com/ExTool/) website.
 * [CGThresholds](https://github.com/pprovart/CGThresholds) - Transmits anonymous data to [CGThresholdCalculator](https://sites.google.com/site/cgtthreshcalc) to calculate the Boundary for Reward Tiers.
