@@ -15,6 +15,7 @@ Available plugins - Confirmed working under Python 3.7
 * [Exploration Progress](https://github.com/DlljsCodes/exploration-progress) - Allows explorer players to see their progress from one star system to another.
 * [EDMCJumpSpeed](https://github.com/inorton/EDMCJumpSpeed) - Shows trip distance and speed.
 * [Hourly Income](https://github.com/Exynom/EDMC-HourlyIncome) - Displays your hourly income.
+* [LandingPad](https://github.com/bgol/LandingPad) - Helps people to find their assigned landingpad position in starports.
 
 
 Available plugins - Confirmed NOT working under Python 3.7
@@ -24,7 +25,6 @@ Available plugins - Confirmed NOT working under Python 3.7
 
 Available plugins - Unknown Python 3.7 status
 --------
-* [LandingPad](https://github.com/bgol/LandingPad) - Helps people to find their assigned landingpad position in starports.
 * [StreamSource](https://github.com/Marginal/StreamSource) - Outputs status info to files for use as text sources in live streaming software such as Open Broadcaster Software (OBS), GameShow, XSplit, etc.
 * [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
 * [EDMC_SpanshRouter](https://github.com/CMDR-Kiel42/EDMC_SpanshRouter) - Automatically copies to your clipboard the next waypoint on a route you planned using [Spansh](https://www.spansh.co.uk/plotter) Neutron Plotter.
