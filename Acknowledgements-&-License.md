@@ -37,6 +37,6 @@ Acknowledgements
 
 License
 -------
-Copyright © 2015-2017 Jonathan Harris.
+Copyright © 2015-2019 Jonathan Harris, 2020 EDCD.
 
 Licensed under the [GNU Public License (GPL)](http://www.gnu.org/licenses/gpl-2.0.html) version 2 or later.
