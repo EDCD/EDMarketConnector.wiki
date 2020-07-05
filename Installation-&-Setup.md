@@ -1,12 +1,6 @@
 Installation
 --------
 
-Mac:
-
-* Requires Mac OS 10.10 or later.
-* Download the `.zip` archive of the [latest release](https://github.com/Marginal/EDMarketConnector/releases/latest).
-* The zip archive contains the **EDMarketConnector** app - move this app to **Applications** or wherever you want it.
-* Double-click on the app to run it.
 
 Windows:
 
@@ -31,6 +25,14 @@ Linux with Wine:
 
 * Follow the above instructions for Windows.
 
+Mac:
+
+* For EDMC 3.44 and later you'll need to [run from source](https://github.com/Marginal/EDMarketConnector/wiki/Running-from-source).
+* For EDMC 3.43 and earlier there are packages available.
+    * Requires Mac OS 10.10 or later.
+    * Download the `.zip` archive of the [latest release](https://github.com/Marginal/EDMarketConnector/releases/latest).
+    * The zip archive contains the **EDMarketConnector** app - move this app to **Applications** or wherever you want it.
+    * Double-click on the app to run it.
 
 Setup
 --------
