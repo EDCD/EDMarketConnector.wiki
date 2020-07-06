@@ -1,37 +1,45 @@
 Installation
 ===
 
-Windows:
+* Windows:
 
-* Requires Windows 7 or later.
-* Download the `.msi` package of the [latest release](https://github.com/Marginal/EDMarketConnector/releases/latest).
-* Double-click on it to install.
-* Run **Elite Dangerous Market Connector** from the Start Menu or Start Screen.
+    * Requires Windows 7 or later.
+    * Download the `.msi` package of the [latest release](https://github.com/Marginal/EDMarketConnector/releases/latest).
+    * Double-click on it to install.
+    * Run **Elite Dangerous Market Connector** from the Start Menu or Start Screen.
+
+* Windows in custom location, i.e. a different drive:
+    * In Windows "Apps" uninstall "Elite Dangerous Market Connector".
+    * At a Command Prompt type, e.g.:
+
+        `msiexec /i "X:\path\to\EDMarketConnector_win_NNN.msi" INSTALLDIR="Y:\destination\EDMarketConnector`
+
+    Future updates will also be installed to this location.
 
 
-Linux with Steam Play:
+* Linux with Steam Play:
 
-* Copy and paste the following into a Terminal app window:
+    * Copy and paste the following into a Terminal app window:
 
-  `mkdir -p ~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved\ Games/Frontier\ Developments/Elite\ Dangerous`
+        `mkdir -p ~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved\ Games/Frontier\ Developments/Elite\ Dangerous`
 
-  and press Enter (assuming that your Steam library is in the default `~/.steam` location).
-* (Re)-start the game.
-* Follow the instructions on [running from source](https://github.com/Marginal/EDMarketConnector/wiki/Running-from-source).
-* Adjust the “E:D journal file location” setting on the Configuration tab to point to `~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous`.
+        and press Enter (assuming that your Steam library is in the default `~/.steam` location).
+    * (Re)-start the game.
+    * Follow the instructions on [running from source](https://github.com/Marginal/EDMarketConnector/wiki/Running-from-source).
+    * Adjust the “E:D journal file location” setting on the Configuration tab to point to `~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved Games/Frontier Developments/Elite Dangerous`.
 
-Linux with Wine:
+* Linux with Wine:
 
-* Follow the above instructions for Windows.
+    * Follow the above instructions for Windows.
 
-Mac:
+* Mac:
 
-* For EDMC 3.44 and later you'll need to [run from source](https://github.com/Marginal/EDMarketConnector/wiki/Running-from-source).
-* For EDMC 3.43 and earlier there are packages available.
-    * Requires Mac OS 10.10 or later.
-    * Download the `.zip` archive of the [latest release](https://github.com/Marginal/EDMarketConnector/releases/latest).
-    * The zip archive contains the **EDMarketConnector** app - move this app to **Applications** or wherever you want it.
-    * Double-click on the app to run it.
+    * For EDMC 3.44 and later you'll need to [run from source](https://github.com/Marginal/EDMarketConnector/wiki/Running-from-source).
+    * For EDMC 3.43 and earlier there are packages available.
+        * Requires Mac OS 10.10 or later.
+        * Download the `.zip` archive of the [latest release](https://github.com/Marginal/EDMarketConnector/releases/latest).
+        * The zip archive contains the **EDMarketConnector** app - move this app to **Applications** or wherever you want it.
+        * Double-click on the app to run it.
 
 Setup
 --------
