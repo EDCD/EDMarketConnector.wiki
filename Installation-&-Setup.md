@@ -1,5 +1,5 @@
 Installation
---------
+===
 
 Windows:
 
@@ -71,3 +71,15 @@ You can send a record of your Cmdr's details, ship details, cargo, materials, mi
 
 You can send a record of your Cmdr's details, ship details, cargo, materials, missions, community goal progress, and flight log to [Inara](https://inara.cz/). You will need to register for an account and then follow the “[Inara credentials](https://inara.cz/settings-api/)” link to obtain your API key. Your flight log on Inara is updated in real-time. Other information is updated on startup and then less frequently - typically on leaving a station.
 
+
+Uninstall
+===
+Mac:
+
+* Delete the **EDMarketConnector** app.
+
+Windows:
+
+* Uninstall **Elite Dangerous Market Connector** from Control Panel → Programs.  NB: Registry keys will remain in place.
+
+Note: Uninstalling the app does not delete any output files that it has previously written.
