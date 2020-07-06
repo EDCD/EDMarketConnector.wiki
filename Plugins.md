@@ -1,9 +1,21 @@
-Plugins extend the behaviour of this app. To install a downloaded plugin:
+Plugins allow you to customise and extend the behavior of EDMC.
 
-* On the Plugins settings tab press the “Open” button. This reveals the `plugins` folder where this app looks for plugins.
+Installing a Plugin
+---
+
+To install a downloaded plugin:
+
+* Navigate to the Plugins tab on 'File' > 'Settings', then press the “Open” button. This shows the `plugins` folder where this app looks for plugins.
 * Open the `.zip` archive that you downloaded and move the folder contained inside into the `plugins` folder.
 
 You will need to re-start EDMC for it to notice the new plugin.
+
+Reporting problems with Plugins
+---
+In the first instance all issues with EDMC plugins (other than the core
+plugins 'EDDN', 'EDSM' and 'Inara') should be reported to the author of
+that plugin, **not as an issue on the main EDMC project**.
+
 
 Available plugins - Confirmed working under Python 3.7
 --------
