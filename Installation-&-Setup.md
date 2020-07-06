@@ -91,3 +91,5 @@ Windows:
 * Uninstall **Elite Dangerous Market Connector** from Control Panel → Programs.  NB: Registry keys will remain in place.
 
 Note: Uninstalling the app does not delete any output files that it has previously written.
+
+See also [Location of configuration files](Troubleshooting#location-of-configuration-files).
