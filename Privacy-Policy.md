@@ -38,6 +38,10 @@ collect the following information about you:
 - Your Operating System.
 - Your Internet Protocol (“IP”) Address.
 
+but GitHub will be receiving this information instead.
+
+---
+## Third-Party Sites
 At your choice this app transmits some of your Commander details to third-party services as follows:
 
 ### EDDN
@@ -77,6 +81,6 @@ this application transmits details about your Commander to the
 
 You can control how much of this information is visible to other people [here](https://inara.cz/settings/).
 
-### Plugins
+## Plugins
 
 If you have installed any [plugins](https://github.com/EDCD/EDMarketConnector/wiki/Plugins) this app makes your Commander details available to those plugins.
