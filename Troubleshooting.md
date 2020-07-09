@@ -116,10 +116,6 @@ If 2 this problem may or may not resolve itself in time.
 
 
 ---
-# Linux
-
-
----
 
 # Location of configuration files
 If your configuration has been corrupted, or badly set, such that you can't run the program to fix it, or you otherwise need to directly access the configuration then these are the locations of the configuration:
