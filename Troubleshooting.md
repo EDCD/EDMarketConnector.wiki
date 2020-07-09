@@ -72,7 +72,7 @@ You'll see a very long cooldown period if your system's time of day changes whil
 
 ### Update Error!
 If you get an error trying to download an update to EDMC this could be
-because the [GitHub server](https://github.com/Marginal/EDMarketConnector/releases/latest)
+because the [GitHub server](https://github.com/EDCD/EDMarketConnector/releases/latest)
 that hosts this app's updates only supports TLS 1.2 and higher.
 
 Follow [these](https://help.passageways.com/hc/en-us/articles/115005183226-How-to-enable-TLS-1-2-in-Internet-Explorer-11-and-MS-Edge)
@@ -92,7 +92,7 @@ If your configuration has been corrupted, or badly set, such that you can't run 
 * Linux: Configuration is stored in the file `${HOME}/.config/EDMarketConnector/EDMarketConnector.ini`
 
 ### Reporting a problem
-Please report a problem as a new GitHub [issue](https://github.com/Marginal/EDMarketConnector/issues/new). Please wait for the error to occur and zip up and attach this app's log file to the new issue:
+Please report a problem as a new GitHub [issue](https://github.com/EDCD/EDMarketConnector/issues/new). Please wait for the error to occur and zip up and attach this app's log file to the new issue:
 
 Mac:
 

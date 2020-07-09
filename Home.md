@@ -24,11 +24,11 @@ Click on the system name to view its entry in [Elite: Dangerous Database](https:
 
 Click on the station name to view its entry in [eddb](https://eddb.io/), [EDSM](https://www.edsm.net/) or [Inara](https://inara.cz) in your web browser.
 
-![Windows screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/mac.png)
+![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/mac.png)
 
-![Windows screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/win_dark.png) &nbsp; ![Mac screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/mac_dark.png)
+![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win_dark.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/mac_dark.png)
 
-![Windows screenshot](https://github.com/Marginal/EDMarketConnector/raw/master/img/win_transparent.png)
+![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win_transparent.png)
 
 [Get started](Installation-&-Setup)
 --------
