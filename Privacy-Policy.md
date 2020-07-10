@@ -53,7 +53,7 @@ of the application's settings:
 - Send system and scan data to the Elite Dangerous Data Network (on by default)
 
 then your Cmdr name and your in-game location are transmitted to the
-[Elite Dangerous Data Network](https://github.com/EDSM-NET/EDDN/wiki) (“EDDN”). 
+[Elite Dangerous Data Network](https://github.com/EDCD/EDDN/wiki) (“EDDN”). 
 Your Cmdr name is not visible to other users of the EDDN service.
 
 ### EDSM
