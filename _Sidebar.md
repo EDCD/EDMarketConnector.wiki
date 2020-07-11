@@ -3,6 +3,7 @@ Contents
 
 * [[Home]]
 * [Installation & Setup](Installation-&-Setup)
+* [[New user guide]]
 * [[Plugins]]
 * [[Troubleshooting]]
 * [[Translations]]
