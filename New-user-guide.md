@@ -25,10 +25,8 @@ license.  This will trigger you having to choose your Commander name, as
 well as a few other things.
 
 At this stage this application knows enough to ask your to authorize it
-to utilise the Frontier CAPI service (which it uses to automatically
-retrieve station commodity information, and for access to the
-information about all the ships you own, not just the one you're
-currently using).
+to utilise the Frontier CAPI service, necessary for several functions of
+this application.
 
 *There is a known bug where the browser tab/window for this might open
 twice.  Just ignore the first tab/window and use the second.*
