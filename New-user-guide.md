@@ -3,7 +3,7 @@ Eventually this document aims to guide New Users through any caveats and
 common issues with getting the application set up the first time.
 
 For now it's mostly going to document the various caveats and issues you
-might encounter.  See also [Troubelshooting](Troubleshooting.md).
+might encounter.  See also [Troubleshooting](Troubleshooting.md).
 
 ## You need to have logged into the game at least once
 Until you have fully logged into the game, including having chosen a
