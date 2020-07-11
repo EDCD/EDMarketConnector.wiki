@@ -67,10 +67,25 @@ want to ensure that EDDB etc have the latest commodities information
 then you can press the 'Update' button to trigger this.
 
 There is an enforced cooldown on how often you can do this so as to not
-over-tax the Frontier CAPI service.
+over-tax the Frontier CAPI service. The text 'Update' will change to
+'cooldown XXs' during this cooldown.
 
 Plugins might have their own internal cooldowns or queues which
 cause pressing this button to not necessarily send/update data.
+
+## Bottom status line
+
+The bottom-most line of stock EDMC (no extra plugins), just below the
+'Update' button, is used for short messages conveying status
+information and/or errors.
+
+## Log file
+
+Anything the application prints is redirected to a log file
+
+	%TEMP%\EDMarketConnector.log
+
+See also [Troubleshooting](Troubleshooting.md)
 
 --- 
 ![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/mac.png)
@@ -81,7 +96,9 @@ cause pressing this button to not necessarily send/update data.
 
 ---
 # Miscellaneous
-To get started with the application see[Installation & Setup](Installation-&-Setup)
+To get started with the application see
+[Installation & Setup](Installation-&-Setup)
+and [New user guide](New-user-guide.md).
 
 Support is available in the #edmc channel of the
 [![Discord chat](https://img.shields.io/discord/164411426939600896.svg?style=social&label=Discord%20chat)](https://discord.gg/usQ5e6n)
