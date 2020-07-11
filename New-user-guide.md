@@ -10,8 +10,8 @@ Until you have fully logged into the game, including having chosen a
 name for your Commander, you will not be able to access all of the
 settings for this application.  This notably includes:
 
- * EDSM Command and API Key.
- * Inara API key.
+ * EDSM "Commander Name" and "API Key".
+ * Inara "API Key".
 
 NB: Moving/Deleting all your Journal files will make this application
 think you've never logged in.  It uses the *latest* Journal file to
