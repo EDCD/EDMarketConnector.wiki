@@ -96,6 +96,13 @@ instructions to change your Windows settings to disable the
 [deprecated](https://tools.ietf.org/html/rfc7568) SSL 2.0 and 3.0
 protocols and enable TLS 1.2.
 
+## Missing VCRUNTIME140.DLL
+If you're on any version of Windows 10 then you shouldn't see an error
+like this.  If you're on Windows 8.1 or earlier than you should check
+Windows Update for "Universal CRT" or "VCRedist".  If that fails then
+install the **x86** version of the
+"[Microsoft Visual C++ 2015 Redistributable Update 3 RC](https://www.microsoft.com/en-us/download/details.aspx?id=52685)".
+
 ---
 # Multi-Accounting
 
