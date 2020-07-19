@@ -116,6 +116,10 @@ The user-interface is deliberately minimal - your choice of data is automaticall
 
 
 ## Ship Name
+The text next to the label 'Ship:' will contain either the model of
+your ship, or if you have set a ship name in the game 'Livery'
+interface it will show that instead.
+
 Click on the ship name to view its loadout on your chosen 'Shipyard'
 provider in your web browser.
 
