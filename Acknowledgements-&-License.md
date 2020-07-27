@@ -30,7 +30,7 @@ Acknowledgements
 3, and taking over as principle maintainer mid-June 2020.
 * Thanks to [Ian Norton](https://github.com/inorton) for plugin support.
 * Thanks to [A_D](https://github.com/A-UNDERSCORE-D) for general
-programming contributions.
+programming contributions, and being endlessly patient with Athanasius as he learned better Python practices.
 * Thanks to [Cmdr Anthor](https://github.com/EDSM-NET) and [James Muscat](https://github.com/jamesremuscat) for [EDDN](https://github.com/EDCD/EDDN/wiki).
 * Thanks to [Andargor](https://github.com/Andargor) for the idea of using the “Companion” interface in [edce-client](https://github.com/Andargor/edce-client).
 * Uses [Python Keyring Lib](https://github.com/jaraco/keyring) by Jason R. Coombs, Kang Zhang, et al.
