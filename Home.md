@@ -150,11 +150,11 @@ provider in your web browser.
 
  * Change which provider you use on 'File' &gt; 'Settings' &gt;
  'Configuration' (tab) &gt; 'Preferred websites' &gt; 'Station'.
- * This only works whilst docked.  You might see an `×`
- character as the name sometimes when not docked.  This means the
- application has determined that you are in a populated system and
- clicking this `×` will open the *system* page so you can see a listing
- of stations in the current system.
+ * This works whilst docked, or after requesting docking permission.
+  You might see an `×` character as the name sometimes when not docked.
+  This means the application has determined that you are in a populated 
+  system and clicking this `×` will open the *system* page so you can
+  see a listing of stations in the current system.
  * Similarly to the 'System' name, this might not be clickable if your
  chosen 'Station' provider doesn't have data for the station in question.
  You'll see the 'stop sign' icon on mouseover if this is the case.
