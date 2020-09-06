@@ -41,7 +41,7 @@ twice.  Just ignore the first tab/window and use the second.*
 See [Issue #583](https://github.com/EDCD/EDMarketConnector/issues/583).
 
 We have also had reports of the application acting weirdly during the
-Frontier Authorization flow.  Please [report an issue](https://github.com/EDCD/EDMarketConnector/issues/new/choose)
+Frontier Authorization flow.  Please [report an issue](https://github.com/EDCD/EDMarketConnector/issues/new?assignees=&labels=bug%2C+unconfirmed&template=bug_report.md&title=)
 if you experience any weirdness with this!  In particularly we'll need
 to know your default web browser, any anti-virus of software firewalls
 installed and active on your system and the contents of your

@@ -24,7 +24,7 @@ to get access to correct it.
 
 Translating a New Language
 ---
-If you feel able to contribute a full translation for an additional language then please [open an issue](https://github.com/EDCD/EDMarketConnector/issues/new/choose)
+If you feel able to contribute a full translation for an additional language then please [open an issue](https://github.com/EDCD/EDMarketConnector/issues/new?assignees=&labels=Translations&template=new-translation-language.md&title=%5BTranslations%5D+New+language+-+)
 to request the language be added.
 
 Guidelines
