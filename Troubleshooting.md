@@ -159,6 +159,7 @@ like this.  If you're on Windows 8.1 or earlier than you should check
 Windows Update for "Universal CRT" or "VCRedist".  If that fails then
 install the **x86** version of the
 "[Microsoft Visual C++ 2015 Redistributable Update 3 RC](https://www.microsoft.com/en-us/download/details.aspx?id=52685)".
+Alternate URL: "[The latest supported Visual C++ downloads](https://support.microsoft.com/en-in/help/2977003/the-latest-supported-visual-c-downloads)".
 
 ---
 # Multi-Accounting
