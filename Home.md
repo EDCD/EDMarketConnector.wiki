@@ -54,6 +54,9 @@ the game.
 The [Elite Dangerous Community Developers](https://edcd.github.io/)
 ("EDCD" website lists some more, and we're sure there are others.
 
+## Contributing
+If you think you have a good idea for extending or improving EDMC then please read [Contributing.md](https://github.com/EDCD/EDMarketConnector/blob/main/Contributing.md).
+
 ## Functionality
 
  * Optionally saves station commodity market prices to files on your
