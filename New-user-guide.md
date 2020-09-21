@@ -45,9 +45,8 @@ Frontier Authorization flow.  Please [report an issue](https://github.com/EDCD/E
 if you experience any weirdness with this!  In particularly we'll need
 to know your default web browser, any anti-virus of software firewalls
 installed and active on your system and the contents of your
-`%TEMP%\EDMarketConnector.log` immediately after you experience the
-problem.
-
+[Log File](Troubleshooting#debug-log-files) immediately after experiencing
+the issue.
 
 ## After you have Authorized the Application
 Once you've entered your Frontier Account credentials and approved this
