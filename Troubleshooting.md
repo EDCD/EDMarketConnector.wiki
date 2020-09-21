@@ -3,7 +3,7 @@
 ## Last logged "Locale LC_ALL: ..."
 
 If you're using EDMC 4.1.0 or later (including betas) you might find the
-program fails to start with the last line in the [Debug Log File](#410-and-later-including-betas)
+program fails to start with the last line in the [Debug Log File](#debug-log-files)
 being something like:
 
 ```
@@ -229,7 +229,7 @@ If your configuration has been corrupted, or badly set, such that you can't run 
 Please report a problem as a new GitHub [issue](https://github.com/EDCD/EDMarketConnector/issues/new?assignees=&labels=bug%2C+unconfirmed&template=bug_report.md&title=).
 .
 
-## 4.1.0 and later (including betas)
+## Debug Log Files
 If you are using 4.1.0, or later (including betas of 4.1.0) then there is a new
 set of rotated logfiles in the location:
 
