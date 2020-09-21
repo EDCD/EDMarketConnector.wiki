@@ -211,13 +211,10 @@ immediately or at all.
 The bottom-most line of EDMC, just below the 'Update' button, is used
 for short messages conveying status information and/or errors.
 
-## Log file
+## If you encounter problems
 
-Anything the application prints is redirected to a log file
-
-	%TEMP%\EDMarketConnector.log
-
-See also [Troubleshooting](Troubleshooting.md)
+Please see [Troubleshooting](Troubleshooting.md), including the location of
+the [Log Files](Troubleshootint cg#debug-log-files).
 
 --- 
 ![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/mac.png)
