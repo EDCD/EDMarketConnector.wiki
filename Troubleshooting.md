@@ -3,8 +3,8 @@
 ## Last logged "Locale LC_ALL: ..."
 
 If you're using EDMC 4.1.0 or later (including betas) you might find the
-program fails to start with the last line in the [Debug Log File]() being
-something like:
+program fails to start with the last line in the [Debug Log File](#410-and-later-including-betas)
+being something like:
 
 ```
 2020-09-20 22:54:03.164 - DEBUG - EDMarketConnector.__main__:1071: Locale LC_ALL: ('Russian_Russia', '1251')
