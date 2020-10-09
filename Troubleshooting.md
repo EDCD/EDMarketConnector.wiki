@@ -242,9 +242,17 @@ If your configuration has been corrupted, or badly set, such that you can't run 
 --
 # Reporting a problem
 Please report a problem as a new GitHub [issue](https://github.com/EDCD/EDMarketConnector/issues/new?assignees=&labels=bug%2C+unconfirmed&template=bug_report.md&title=).
-.
-Be sure to attach a relevant log file as detailed below (Debug log file
-preferred).
+**Do not decide you do not need to use the Bug Report template.  All of the
+information it asks for is vital in diagnosing any bugs.**
+
+Be sure to attach both:
+
+ 1. A relevant [debug log file](#debug-log-file) - these are always at DEBUG
+   level, or even TRACE if you use the `--trace` command-line option, so might
+   contain information not in...
+ 1. The [plain log file](#plain-log-file) **immediately** *after the bug
+   occurs*.  In addition to actually logged output this contains any other
+   output which won't be in the debug log file.
 
 ## Debug Log Files
 If you are using 4.1.0, or later (including betas of 4.1.0) then there is a new
@@ -263,6 +271,10 @@ These files also *always* contain DEBUG output,
 whereas the file detailed below only contains raw `print()` output and anything
 logged at the level you have configured.
 
+They do **not contain** plain `print(..)` and other non-logged output, so we
+still need you to also supply the [plain log file](#plain-log-file) in bug
+reports as well.
+
 ## Plain Log File
 Prior to EDMC 4.1.0 the only logfile is re-created on each run of the program.
 As such you will need to re-create the issue and then make a copy of the file:
@@ -270,3 +282,8 @@ As such you will need to re-create the issue and then make a copy of the file:
 * Windows: `%TEMP%\EDMarketConnector.log`
 * Mac: `$TMPDIR/EDMarketConnector.log`
 * Linux: `$TMPDIR/EDMarketConnector.log`
+
+This file contains redirected "standard and error output", i.e. all console
+output of the program.  As such it might contain output not present in the
+[debug log files](#debug-log-files) and it is vital you attach *this* file
+to bug reports as well.

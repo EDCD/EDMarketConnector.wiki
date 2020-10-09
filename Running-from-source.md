@@ -1,17 +1,22 @@
 Running from source
 ===
 
-1. Download and extract the [latest stable source code](https://github.com/EDCD/EDMarketConnector/archive/stable.zip).
+1. You have two choices:
+    1. Using a zip of the latest stable source. Download and extract the
+     [latest stable source code](https://github.com/EDCD/EDMarketConnector/archive/stable.zip).
+ 
+    1. OR Clone and checkout the source using git:
+        1. `cd <directory you want ot be the parent of the source>`
+        1. `git clone git@github.com:EDCD/EDMarketConnector.git`
+        1. `cd EDMarketConnector`
+        1. `git checkout stable`
 
     As per [Contributing.md](https://github.com/EDCD/EDMarketConnector/blob/main/Contributing.md#git-branch-structure-and-tag-conventions)
 `stable` will contain the latest released code, or possibly some extra
 commits leading up to the next release.  If you're feeling slightly
-braver you could download and extract the [main branch source code](https://github.com/EDCD/EDMarketConnector/archive/main.zip)
-instead which might contain newer code that we consider stable enough for
-the next release.
-
-    You can `git clone` the repository instead and use the appropriate
-    branch that way if you prefer.
+braver you could use the [main branch source code](https://github.com/EDCD/EDMarketConnector/archive/main.zip)
+(or `git checkout main`) instead which might contain newer code that we
+consider stable enough for the next release.
 
     *NB: Do not use the `master` branch*, it's almost empty!  The name is
     deprecated and we use `main` instead.
@@ -20,10 +25,12 @@ the next release.
 
 1. Ensure additional necessary Python modules are installed with `pip install -r requirements.txt` .
     * Note that on Debian (at least up to and including 10.x aka 'Buster') you'll `pip3 install -r requirements.txt` .
-    * If you get 'command not found' or similar for the 'pip' command then try: `python -m pip install -r requirements.txt` .
+    * If you get 'command not found' or similar for the 'pip' command then
+     first try: `python -m pip --user install pip`.
 
 1. Ensure you have tkinter installed if required (such as on Linux)
-    * On Debian / *buntu / *buntu derivatives the package you want is `python3-tk`
+    * On Debian / Ubuntu / other Debian derivatives the package you want is
+     `python3-tk`.
 
 1. Run this application:
 
