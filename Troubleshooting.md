@@ -46,6 +46,15 @@ The authentication didn't complete correctly for some reason. This can be caused
 - Entering credentials for a different Cmdr - see [Error: Wrong Cmdr](#error-wrong-cmdr).
 - Entering Steam credentials instead of Frontier credentials - see [Error: User not found](#error-user-not-found).
 
+## App does not open Frontier authentication website
+The app needs to see your Journal Files in order to detect your Commander and
+initiate the Frontier authentication.
+
+One known cause of this is playing the game via GeForce NOW.  As this is a
+cloud gaming service the Journal Files are also in the cloud, not on your
+local machine, and thus EDMC can't see them.  This will not work.  It is
+assumed that the same will be true of other cloud gaming services.
+
 ## Error: Invalid Credentials
 See [above](#app-repeatedly-opens-the-frontier-authentication-website).
 
