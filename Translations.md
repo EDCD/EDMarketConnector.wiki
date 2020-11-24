@@ -45,6 +45,10 @@ There are a number of things about the phrases on OneSkyApp that might seem conf
     the '{APP}' intact as it would be replaced with the text 'E:D Market Connector' to make the
     entire phrase "About E:D Market Connector" in the original English.
 
+1. In addition to the previous point there's at least one instance of the string `%H:%M:%S` which
+  should be left as-is, not translated.  The comment on the relevant phrase calls this out, so
+  in general pay attention to those comments.
+
 1. Any phrase that matches an in-game name should be left as it shows in-game.  If the
   game has a translation for your language then do use the in-game translation for this.
   Examples include:
