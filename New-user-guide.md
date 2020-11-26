@@ -5,10 +5,9 @@ common issues with getting the application set up the first time.
 For now it's mostly going to document the various caveats and issues you
 might encounter.  See also [Troubleshooting](Troubleshooting.md).
 
-## You need to have logged into the game at least once (i.e. Open/Solo play)
+## You need to be fully logged into the game (i.e. Open/Solo play)
 The very first thing you should so is ensure you have logged into the
-game fully, including having chosen Commander name and entered the game world (not the tutorial),
-at least once.
+game fully, including having chosen Commander name and entered the game world (not the tutorial).
 
 If you're a completely new player this will entail playing through the
 initial tutorial until you've jumped to another system and docked.  It
