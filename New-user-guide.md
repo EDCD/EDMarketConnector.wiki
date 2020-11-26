@@ -5,7 +5,7 @@ common issues with getting the application set up the first time.
 For now it's mostly going to document the various caveats and issues you
 might encounter.  See also [Troubleshooting](Troubleshooting.md).
 
-## You need to have logged into the game at least once
+## You need to have logged into the game at least once (i.e. Open/Solo play)
 The very first thing you should so is ensure you have logged into the
 game fully, including having chosen Commander name, at least once.
 
