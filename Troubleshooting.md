@@ -260,6 +260,10 @@ website during the callback to a URL beginning `edmc://` .
 
 You can simply click 'Send anyway', there's nothing nefarious going on.
 
+Furthermore there's no reason to not tick "Always allow auth.frontierstore.net
+to open links of this type in the associated app" on the subsequent pop-up.
+It will save you the extra click in future.
+
 ---
 <!-- vim-markdown-toc Redcarpet -->
 
