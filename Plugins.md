@@ -29,6 +29,7 @@ Available plugins - Confirmed working under Python 3.7
 * [EDMC-FuelStatus](https://github.com/alterNERDtive/EDMC-FuelStatus) - Displays fuel levels (main tank + active reservoir).
 * [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
 * [EDMC_SpanshRouter](https://github.com/CMDR-Kiel42/EDMC_SpanshRouter) - Automatically copies to your clipboard the next waypoint on a route you planned using [Spansh](https://www.spansh.co.uk/plotter) Neutron Plotter.
+* [edmcoverlay2](https://github.com/sersorrel/edmcoverlay2) - EDMC Overlay for Linux.
 * [EDMCJumpSpeed](https://github.com/inorton/EDMCJumpSpeed) - Shows trip distance and speed.
 * [EDMCMagpie](https://gitlab.com/flat-galaxy/mineralmagpie/edmcmagpie) - Feeds the [Mineral Magpie](http://magpie.edhits.space/) data.
 * [ED Recon](https://github.com/lekeno/edr) - Warn about dangerous commanders and help bounty or powerplay hunters to chase them.
