@@ -30,7 +30,7 @@ other expansion) and log all the way in (i.e. select 'Open Play',
 'Private Group', or 'Solo' mode and end up in space, docked at a
 station, or on a planet/moon surface).
 
-##The Frontier Authorization Flow
+## The Frontier Authorization Flow
 Once this application knows your Commander name it will prompt you to
 authorize it to use the Frontier CAPI service by opening a web browser
 window/tab.  This will use your system's default web browser.
