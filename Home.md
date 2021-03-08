@@ -217,11 +217,11 @@ Please see [Troubleshooting](Troubleshooting.md), including the location of
 the [Log Files](Troubleshooting#debug-log-files).
 
 --- 
-![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/mac.png)
+![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/win.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/mac.png)
 
-![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win_dark.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/mac_dark.png)
+![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/win_dark.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/mac_dark.png)
 
-![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/master/img/win_transparent.png)
+![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/win_transparent.png)
 
 ---
 # Miscellaneous
