@@ -436,7 +436,7 @@ this Application won't be able to read what doesn't exist.
 
 <!-- vim-markdown-toc -->
 ## I forgot to run the app - is there a way to process the missing data?
-EDMC only processes live data from E:D. But you can upload your [journal](#doesnt-auto-update-andor-persistently-gives-server-is-lagging-error) file(s) for the missing period to [EDSM](https://www.edsm.net/en/settings/import/journal) and [Inara](https://inara.cz/settings/).
+EDMC only processes live data from the Game. But you can upload your [journal](#doesnt-auto-update-andor-persistently-gives-server-is-lagging-error) file(s) for the missing period to [EDSM](https://www.edsm.net/en/settings/import/journal) and [Inara](https://inara.cz/settings/).
 
 <!-- vim-markdown-toc Redcarpet -->
 
