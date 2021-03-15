@@ -1,4 +1,4 @@
-#Running from source
+# Running from source
 
 You will currently need at least Python 3.7.x to run `stable` code.  In order to run
 `develop` you will need Python 3.8.x or higher (3.9.x has had some testing).
@@ -32,12 +32,22 @@ On Debian you will need the `python3-pip` package installed.
 
 Otherwise see [Installing pip](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/#installing-pip).
 
-## Ensure you have tkinter installed
+## Ensure you have dependencies installed
 
+### tkinter
 If using a python.org package it will include this.
 
-On Debian / Ubuntu / other Debian derivatives the package you need to install
-is `python3-tk`.
+On Debian, Ubuntu, and other Debian derivatives the package you need to install
+is `python3-tk`:
+
+`sudo apt install python3-tk`
+
+For other Linux distributions you will need to find the requisite package and
+how to install it.  Keep in mind you need 'tkinter' for 'python3'.  Installing
+'tkinter' for Python 2.7 won't help you.
+
+### Others
+All other dependencies will be handled by `pip` below.
 
 ## Obtain a copy of the application source
 
