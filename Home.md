@@ -134,7 +134,7 @@ will simply be the name of the Commander whose Private Group you are
 currently using.
 
 If you are taking part in Multi-Crew activities on another Commander's
-ship then this will be of the form: `<Commander Name> / <Name of Commander whos ship you're in>`.
+ship then this will be of the form: `<Commander Name> / <Name of Commander whose ship you're in>`.
 
 You can differentiate this from the Private Group case by checking if you
 have a 'Ship:' or 'Role:' label, see below.
