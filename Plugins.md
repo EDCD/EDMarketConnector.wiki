@@ -17,7 +17,7 @@ plugins 'EDDN', 'EDSM' and 'Inara') should be reported to the author of
 that plugin, **not as an issue on the main EDMC project**.
 
 
-Available plugins - Confirmed working under Python 3.7
+Available plugins - Confirmed working under Python 3.7+
 --------
 * [ATEL-EDMC](https://github.com/Elite-IGAU/ATEL-EDMC/releases) - Automatically collects "Codex" discovery data, and (optionally) posts public Astronomical Discovery "Telegram" style notices. **NB: Ensure you're using a Python 3.7 compatible version, [1.32 or later](https://github.com/Elite-IGAU/ATEL-EDMC/releases/tag/1.32).**
 * [DistanceCalc](https://github.com/Thurion/DistanceCalc) - Displays the distance to up to 3 systems.
@@ -49,7 +49,7 @@ Available plugins - Confirmed NOT working under Python 3.7
 * [edstats](https://github.com/strideynet/edstats-edmc-plugin/wiki) - A plugin that transmits data to [EDStats](https://edstats.isadankme.me/). [Issue](https://github.com/strideynet/edstats-edmc-plugin/issues/3)
 
 
-Available plugins - Unknown Python 3.7 status
+Available plugins - Unknown Python 3.7+ status
 --------
 <none> ?
 
@@ -63,6 +63,11 @@ The `plugins` folder is located at:
 
 If you would like to write a plugin
 ---
-EDMC is migrating from Python 2.7 to Python 3.7.  Currently the updated documentation for writing a plugin under Python 3.7 is at [PLUGINS.md](https://github.com/EDCD/EDMarketConnector/blob/main/PLUGINS.md). 
+EDMC has migrated from Python 2.7 to Python 3.7 and onwards to 3.9.  Currently 
+the updated documentation for writing a plugin under Python 3.9 is at [PLUGINS.md](https://github.com/EDCD/EDMarketConnector/blob/main/PLUGINS.md). 
+
+**We strongly advise against** making any plugin code compatible with 
+Python 2.7, so as to encourage users to actually update their EDMC install 
+to the latest release.
 
 EDMC 3.46 is the final version using Python 2.7.  The older documentation is still available at [PLUGINS.md](https://github.com/EDCD/EDMarketConnector/blob/rel-346/PLUGINS.md) .
