@@ -144,8 +144,9 @@ The text next to the label 'Ship:' will contain either the model of
 your ship, or if you have set a ship name in the game 'Livery'
 interface it will show that instead.
 
-Click on the ship name to view its loadout on your chosen 'Shipyard'
-provider in your web browser.
+Unless this text is greyed out (indicating we don't yet have loadout
+information for the ship) you can click on the ship name to view its
+loadout on your chosen 'Shipyard' provider in your web browser.
 
  * Change which provider you use on 'File' &gt; 'Settings' &gt;
  'Configuration' (tab) &gt; 'Preferred websites' &gt; 'Shipyard'.
