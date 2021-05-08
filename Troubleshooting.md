@@ -54,6 +54,7 @@ Then to add it back :GenTocRedCarpet
     * [Chrome complains after approving on Frontier's site](#chrome-complains-after-approving-on-frontier-39-s-site)
 * [Third Party Site Plugins (EDSM, EDDB, Inara)](#third-party-site-plugins-edsm-eddb-inara)
     * [Credentials settings are greyed out](#credentials-settings-are-greyed-out)
+    * [Ship name is greyed out and not clickable](#ship-name-is-greyed-out-and-not-clickable)
     * [Help - a plugin is spamming errors in the log](#help-a-plugin-is-spamming-errors-in-the-log)
 * [Firewall and Network Issues](#firewall-and-network-issues)
     * [Error: Can't connect to EDDN](#error-can-39-t-connect-to-eddn)
@@ -414,6 +415,17 @@ You won't be redirected to Frontier's authentication website and can't edit your
 - Elite Dangerous is at the Main Menu. You will be able to edit these values once you've entered the game.
 - The last time you ran Elite Dangerous you didn't enter the game. You will be able to edit these values once you've entered the game.
 - Your “E:D journal file location” setting is incorrect. See [below](#doesnt-auto-update-andor-persistently-gives-server-is-lagging-error).
+
+<!-- vim-markdown-toc Redcarpet -->
+
+<a name='ship-name-is-greyed-out-and-not-clickable'></a>
+
+<!-- vim-markdown-toc -->
+## Ship name is greyed out and not clickable
+The application doesn't have data about your ship loadout, including if the 
+data is empty due to starting a fresh Commander and only having the stock 
+starter ship.  Attempting to send such an empty loadout to Coriolis or EDSY 
+would result in an error, so we prevent this.
 
 <!-- vim-markdown-toc Redcarpet -->
 
