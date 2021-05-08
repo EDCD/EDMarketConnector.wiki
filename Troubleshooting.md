@@ -451,7 +451,7 @@ Examples include:
  * `Inara   400 No reputation value provided.       {"eventName": "setCommanderReputationMajorFaction", "eventTimestamp": "2020-07-15T15:32:42Z", "eventData": []}`
     Inara doesn't like the application trying to send an empty list of
     Major Faction (Empire, Federation, Alliance) reputations.  It's
-    harmless.
+    harmless, and should be fixed in version 5.0.0 and later.
 
 Please
 [report](https://github.com/EDCD/EDMarketConnector/issues/new/choose)
