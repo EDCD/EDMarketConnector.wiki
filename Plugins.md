@@ -37,6 +37,7 @@ Available plugins - Confirmed working under Python 3.7+
 * [Habitable Zone](https://github.com/Marginal/HabZone) - Helps explorers find high-value planets.  **NB: Latest 'Release' is still for Python 2.7, but the latest code commited in github does support Python 3.7.**  [Download a zip of the github master](https://github.com/Marginal/HabZone/archive/master.zip) and install as usual, it will appear as "HabZone-master".  You'll want to remove the old `HabZone-1.20` if you already had it installed, or rename the folder to `HabZone-1.20.disabled`
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
 * [Hourly Income](https://github.com/Exynom/EDMC-HourlyIncome) - Displays your hourly income.
+* [Hutton Helper](https://hot.forthemug.com) - For commanders and truckers that use the Hutton Helper website.
 * [L3-37 for EDMC](https://github.com/WaferMouse/L3-37) - Multi tool plugin for Elite: Dangerous Market Connector (EDMC).
 * [LandingPad](https://github.com/bgol/LandingPad) - Helps people to find their assigned landingpad position in starports.
 * [Red Star Eliminator](https://github.com/Thurion/EDSM-RSE-for-EDMC) (RSE) - Displays names and distances to nearby systems of interest for projects of EDSM. Originally designed to seek out unknown coordinate stars, it has branched out to include several other projects.
