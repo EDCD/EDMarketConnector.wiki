@@ -222,6 +222,12 @@ Please see [Troubleshooting](Troubleshooting.md), including the location of
 the [Log Files](Troubleshooting#debug-log-files).
 
 --- 
+Windows UI, running ED Odyssey, Dark Theme
+
+![Windows Odyssey Dark Theme](https://github.com/EDCD/EDMarketConnector/raw/main/img/UI-Athanasius-101-odyssey-docked-onfoot-cooled-down-l.png)
+
+UI examples pre-Odyssey
+
 ![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/win.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/mac.png)
 
 ![Windows screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/win_dark.png) &nbsp; ![Mac screenshot](https://github.com/EDCD/EDMarketConnector/raw/main/img/mac_dark.png)
