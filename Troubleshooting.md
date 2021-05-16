@@ -63,6 +63,7 @@ Then to add it back :GenTocRedCarpet
     * [Credentials settings are greyed out](#credentials-settings-are-greyed-out)
     * [Ship name is greyed out and not clickable](#ship-name-is-greyed-out-and-not-clickable)
     * [Help - a plugin is spamming errors in the log](#help-a-plugin-is-spamming-errors-in-the-log)
+    * [Inara isn't taking note of my Thargoid kills](#inara-isn-39-t-taking-note-of-my-thargoid-kills)
 * [Firewall and Network Issues](#firewall-and-network-issues)
     * [Error: Can't connect to EDDN](#error-can-39-t-connect-to-eddn)
     * [Error: Can't connect to EDSM](#error-can-39-t-connect-to-edsm)
@@ -646,6 +647,20 @@ Please
 [report](https://github.com/EDCD/EDMarketConnector/issues/new/choose)
 any other such messages you see in your logs so we can document them
 here and/or fix the EDMC code.
+
+<!-- vim-markdown-toc Redcarpet -->
+
+<a name='inara-isn-39-t-taking-note-of-my-thargoid-kills'></a>
+
+<!-- vim-markdown-toc -->
+## Inara isn't taking note of my Thargoid kills
+That data comes purely from Inara itself leveraging a granted Frontier
+Authentication to pull your journals directly from Frontier's CAPI service.
+That way it can be sure no-one is spoofing the data, so no cheating. There's
+no way for EDMC to provide it.
+
+Got to https://inara.cz/ , select 'Commander' from the top menu, then press the
+'Import Frontier Data' buttom top-ish right and follow the instructions.
 
 ---
 <!-- vim-markdown-toc Redcarpet -->
