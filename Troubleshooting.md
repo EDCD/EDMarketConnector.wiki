@@ -48,6 +48,7 @@ Then to add it back :GenTocRedCarpet
     * [Application won't run under Windows 7](#application-won-39-t-run-under-windows-7)
     * [Last logged "Locale LC_ALL: ..."](#last-logged-quot-locale-lc_all-quot)
 * [Problems with Frontier Authentication](#problems-with-frontier-authentication)
+    * [It's asking for auth again after 25 days](#it-39-s-asking-for-auth-again-after-25-days)
     * [App is stuck on 'Logging in...'](#app-is-stuck-on-39-logging-in-39)
     * [App repeatedly opens the Frontier authentication website](#app-repeatedly-opens-the-frontier-authentication-website)
     * [App does not open Frontier authentication website](#app-does-not-open-frontier-authentication-website)
@@ -456,6 +457,18 @@ for 'Control Panel' in the Start Menu.  Alternatively.
 <!-- vim-markdown-toc -->
 # Problems with Frontier Authentication
 
+<!-- vim-markdown-toc Redcarpet -->
+
+<a name='it-39-s-asking-for-auth-again-after-25-days'></a>
+
+<!-- vim-markdown-toc -->
+## It's asking for auth again after 25 days
+25 days after you approved this application the Frontier authorisation 
+server will force us to get you to authorise us again.  That is Frontier's 
+choice and there's nothing we can do about it.
+
+If you are being asked to authorise more often than this 25 days, and it's 
+not due to switching between game accounts, then read on ....
 
 <!-- vim-markdown-toc Redcarpet -->
 
