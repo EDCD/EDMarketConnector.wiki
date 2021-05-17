@@ -97,6 +97,7 @@ data.
 
 
 ## Caveat on starting EDMC first
+
 However, *if your most recent game session didn't include you logging
 all the way into the game* then:
 
