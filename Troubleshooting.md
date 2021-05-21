@@ -59,7 +59,7 @@ Then to add it back :GenTocRedCarpet
     * [500 internal server error](#500-internal-server-error)
     * [Error: User not found](#error-user-not-found)
     * [Error: Missing credentials](#error-missing-credentials)
-    * [unable to get endpoint /profile (or /market, or /shipyard)](#unable-to-get-endpoint-profile-or-market-or-shipyard)
+    * [Frontier CAPI query failure: /profile (or /market, or /shipyard)](#frontier-capi-query-failure-profile-or-market-or-shipyard)
     * [Chrome complains after approving on Frontier's site](#chrome-complains-after-approving-on-frontier-39-s-site)
 * [Third Party Site Plugins (EDSM, EDDB, Inara)](#third-party-site-plugins-edsm-eddb-inara)
     * [Credentials settings are greyed out](#credentials-settings-are-greyed-out)
@@ -579,10 +579,10 @@ name.  Ensure the [Journal files location is set correctly](Troubleshooting#does
 
 <!-- vim-markdown-toc Redcarpet -->
 
-<a name='unable-to-get-endpoint-profile-or-market-or-shipyard'></a>
+<a name='frontier-capi-query-failure-profile-or-market-or-shipyard'></a>
 
 <!-- vim-markdown-toc -->
-## unable to get endpoint /profile (or /market, or /shipyard)
+## Frontier CAPI query failure: /profile (or /market, or /shipyard)
 This refers to an attempt to retrieve data from the Frontier CAPI
 service that didn't receive a response within the timeout (currently
 10 seconds).
