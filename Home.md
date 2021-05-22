@@ -15,8 +15,11 @@ accessible once you've authorised this application.
 
 The primary platform for this application is Windows 10 (any version
 currently supported by Microsoft).  It will probably also function on
-the following, but no testing is done on them: Windows 7, Windows 8,
+the following, but no testing is done on them: Windows 8,
 Windows 8.1.
+
+Versions from 5.0.0 onwards do **not support Windows 7**.  See
+[Release 5.0.0 notes](https://github.com/EDCD/EDMarketConnector/releases/tag/Release%2F5.0.0).
 
 macOS, Linux, and possibly other platforms able to run a Python 3
 program, are supported by
