@@ -41,6 +41,7 @@ Then to add it back :GenTocRedCarpet
 * [Installation Issues](#installation-issues)
     * [Installer and/or executables flagged as malicious/viruses](#installer-and-or-executables-flagged-as-malicious-viruses)
     * [Update Error!](#update-error)
+    * [How do I rollback to a previous version?](#how-do-i-rollback-to-a-previous-version)
     * [Update of application fails silently or with the installer crashing.](#update-of-application-fails-silently-or-with-the-installer-crashing)
     * [Missing VCRUNTIME140.DLL](#missing-vcruntime140-dll)
     * [EDMarketConnector needs permission to use shortcuts](#edmarketconnector-needs-permission-to-use-shortcuts)
@@ -267,6 +268,11 @@ instructions to change your Windows settings to disable the
 [deprecated](https://tools.ietf.org/html/rfc7568) SSL 2.0 and 3.0
 protocols and enable TLS 1.2.
 
+<!-- vim-markdown-toc Redcarpet -->
+
+<a name='how-do-i-rollback-to-a-previous-version'></a>
+
+<!-- vim-markdown-toc -->
 ## How do I rollback to a previous version?
 If you experience sufficient instability and/or bugs with the latest 
 version of the application then you can rollback to a previous version.
