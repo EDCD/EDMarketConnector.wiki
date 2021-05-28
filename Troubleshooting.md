@@ -335,7 +335,7 @@ to fully remove 'Elite Dangerous Market Connector', and then reinstall.
 
 **As in [another answer here](#how-do-i-rollback-to-a-previous-version) 
 uninstalling should not remove any of your settings, saved data, or 
-third-party plugins.
+third-party plugins.**
 
 <!-- vim-markdown-toc Redcarpet -->
 
