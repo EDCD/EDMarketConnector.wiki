@@ -35,6 +35,11 @@ Available plugins - Confirmed working under Python 3.7+
 * [EDMCMagpie](https://gitlab.com/flat-galaxy/mineralmagpie/edmcmagpie) - Feeds the [Mineral Magpie](http://magpie.edhits.space/) data.
 * [ED Recon](https://github.com/lekeno/edr) - Warn about dangerous commanders and help bounty or powerplay hunters to chase them.
 * [Exploration Progress](https://github.com/DlljsCodes/exploration-progress) - Allows explorer players to see their progress from one star system to another.
+* [FCMS](http://absolver.cloud/index.php/s/XkpoRNpyWngJJ9B/download) - A
+  plugin to sync your Fleet Carrier data to [FCMS](https://fleetcarrier.space/).
+  NB: **Do not use the GitHub version at
+  https://github.com/anthonylangsworth/FCMS!**.  It's a fork, not the
+  official version.
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
 * [Hourly Income](https://github.com/Exynom/EDMC-HourlyIncome) - Displays your hourly income.
 * [Hutton Helper](https://hot.forthemug.com) - For commanders and truckers that use the Hutton Helper website.
