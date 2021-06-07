@@ -28,6 +28,7 @@ Available plugins - Confirmed working under Python 3.7+
 * [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
 * [EDMC-FuelStatus](https://github.com/alterNERDtive/EDMC-FuelStatus) - Displays fuel levels (main tank + active reservoir).
 * [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
+* [EDMC-Telemetry](https://github.com/fasteddy516/EDMC-Telemetry) - Provides in-game status and feedback to a custom cockpit and controls that respond to in-game events.
 * [EDMC-Triumvirate](https://github.com/VAKazakov/EDMC-Triumvirate) - plugin of the Gehirn Project, developed by Close Encounters Corps for pilots of the Elite: Dangerous community. A tool with a wide range of features designed to optimize and systematize the pilots' work.
 * [EDMC_SpanshRouter](https://github.com/CMDR-Kiel42/EDMC_SpanshRouter) - Automatically copies to your clipboard the next waypoint on a route you planned using [Spansh](https://www.spansh.co.uk/plotter) Neutron Plotter.
 * [edmcoverlay2](https://github.com/sersorrel/edmcoverlay2) - EDMC Overlay for Linux.
