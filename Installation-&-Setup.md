@@ -2,7 +2,7 @@
 
 ## Windows:
 
-* Requires Windows 7 or later, but only Windows 10 is tested.
+* Requires Windows 8.1 or later, but only Windows 10 is tested.
 * Download the `.msi` package of the [latest release](https://github.com/EDCD/EDMarketConnector/releases/latest).
 * Double-click on it to install.
 * The application should open at the end of the installation process.  Else 
