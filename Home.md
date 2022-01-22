@@ -16,7 +16,7 @@ accessible once you've authorised this application.
 The primary platform for this application is Windows 10 (any version
 currently supported by Microsoft).  It will probably also function on
 the following, but no testing is done on them: Windows 8,
-Windows 8.1.
+Windows 8.1, Windows 11.
 
 In general **we only support this application on OS installs, and 
 configurations, that are *still* supported by their vendor**.
