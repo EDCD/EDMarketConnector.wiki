@@ -28,6 +28,7 @@ Available plugins - Confirmed working under Python 3.7+
 * [EDMC CLog](https://github.com/seldonlabs/edmc_clog) - Show if a commander was reported as a combat logger.  *NB: Latest code works **only with EDMC versions greater than 3.46**, i.e. only Python 3.7 supported.* You could check out the [prior commit](https://github.com/seldonlabs/edmc_clog/commits/v0.2.0) if you want to try it under EDMC 3.46.
 * [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
 * [EDMC-FuelStatus](https://github.com/alterNERDtive/EDMC-FuelStatus) - Displays fuel levels (main tank + active reservoir).
+* [EDMC-Massacres](https://github.com/CMDR-WDX/EDMC-Massacres) - Helps you keep track of accepted Massacre-type missions.
 * [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
 * [EDMC-Telemetry](https://github.com/fasteddy516/EDMC-Telemetry) - Provides in-game status and feedback to a custom cockpit and controls that respond to in-game events.
 * [EDMC-Triumvirate](https://github.com/VAKazakov/EDMC-Triumvirate) - plugin of the Gehirn Project, developed by Close Encounters Corps for pilots of the Elite: Dangerous community. A tool with a wide range of features designed to optimize and systematize the pilots' work.
