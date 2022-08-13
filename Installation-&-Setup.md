@@ -12,7 +12,7 @@
 * In Windows "Apps" uninstall "Elite Dangerous Market Connector".
 * At a Command Prompt type, e.g.:
 
-        `msiexec /i "X:\path\to\EDMarketConnector_win_NNN.msi" INSTALLDIR="Y:\destination\EDMarketConnector`
+        msiexec /i "X:\path\to\EDMarketConnector_win_NNN.msi" INSTALLDIR="Y:\destination\EDMarketConnector"
 
   Future updates will also be installed to this location.
 
