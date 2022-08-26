@@ -330,5 +330,5 @@ To get started with the application see
 and [New user guide](New-user-guide).
 
 Support is available in the #edmc channel of the
-[![Discord chat](https://img.shields.io/discord/164411426939600896.svg?style=social&label=Discord%20chat)](https://discord.gg/usQ5e6n)
+[![Discord chat](https://img.shields.io/discord/164411426939600896.svg?style=social&label=Discord%20chat)](https://discord.gg/DdqJ8nWVGc)
 for [EDCD (Elite Dangerous Community Developers)](https://edcd.github.io/).
