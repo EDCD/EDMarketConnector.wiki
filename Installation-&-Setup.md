@@ -107,7 +107,7 @@ By default these files will be placed in your Documents folder. Since this app w
     [EDDN](https://github.com/EDCD/EDDN/wiki) from where you and others 
     can use it via trading tools such as [eddb](https://eddb.io/),
     [EDSM](https://www.edsm.net/),
-    [Inara](https://inara.cz/),
+    [Inara](https://inara.cz/) ('Live' galaxy only),
     [mEDI's Elite Tools](https://github.com/mEDI-S/mEDI_s-Elite-Tools),
     [Roguey's](https://roguey.co.uk/elite-dangerous/),
     [Trade Dangerous](https://github.com/eyeonus/Trade-Dangerous/wiki) with the
@@ -130,6 +130,10 @@ You will need to register for an account and then follow the
 link to obtain your API key.
 
 ### Inara
+**As of EDMarketConnector 5.6.0 and Update 14 of the game only the 'Live'
+galaxy is supported by Inara**.  Thus, if you are playing only in the 'Legacy'
+galaxy you should just disable the Inara plugin's "Send flight log and Cmdr
+status to Inara' option.
 
 You can send a record of your Cmdr's details, ship details, cargo, materials,
 missions, community goal progress, and flight log to [Inara](https://inara.cz/).
