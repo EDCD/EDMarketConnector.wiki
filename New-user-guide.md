@@ -87,6 +87,11 @@ text to open a browser tab/window on the EDSM page that tells you your
 API key.
 
 ### Setting up Inara
+**As of EDMarketConnector 5.6.0 and Update 14 of the game only the 'Live'
+galaxy is supported by Inara**.  Thus, if you are playing only in the 'Legacy'
+galaxy you should just disable the Inara plugin's "Send flight log and Cmdr 
+status to Inara' option.
+
 If you wish to make use of [Inara.cz](https://inara.cz/) then first
 create an account there, then you can *now* (once Commander name is
 known) access the relevant settings on the 'Inara' tab of this

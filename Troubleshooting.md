@@ -69,6 +69,7 @@ Then to add it back :GenTocRedCarpet
     * [Credentials settings are greyed out](#credentials-settings-are-greyed-out)
     * [Ship name is greyed out and not clickable](#ship-name-is-greyed-out-and-not-clickable)
     * [Help - a plugin is spamming errors in the log](#help-a-plugin-is-spamming-errors-in-the-log)
+    * [Inara isn't updating my commander data at all](#inara-isn-39-t-updating-my-commander-data-at-all)
     * [Inara isn't taking note of my Thargoid kills](#inara-isn-39-t-taking-note-of-my-thargoid-kills)
 * [Firewall and Network Issues](#firewall-and-network-issues)
     * [Error: Can't connect to EDDN](#error-can-39-t-connect-to-eddn)
@@ -747,6 +748,17 @@ Please
 [report](https://github.com/EDCD/EDMarketConnector/issues/new/choose)
 any other such messages you see in your logs so we can document them
 here and/or fix the EDMC code.
+
+<!-- vim-markdown-toc Redcarpet -->
+
+<a name='inara-isn-39-t-updating-my-commander-data-at-all'></a>
+
+<!-- vim-markdown-toc -->
+## Inara isn't updating my commander data at all
+Are you playing in the 'Legacy' galaxy after game Update 14 ?  If so,
+[Inara has chosen to only support the 'Live' galaxy](https://inara.cz/elite/board-thread/7049/463292/#463292)
+and as such this application will not even attempt to send any data if the
+'Live' galaxy is not detected.
 
 <!-- vim-markdown-toc Redcarpet -->
 
