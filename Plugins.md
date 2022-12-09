@@ -19,6 +19,10 @@ that plugin, **not as an issue on the main EDMC project**.
 
 Available plugins - Confirmed working under Python 3.7+
 --------
+**NB: This list is only 'Confirmed' from when EDMarketConnector 4.0.0 moved
+  to python3, rather than python2.7.  Do not take it as a list of plugins that
+  'definitely still work' on the latest version of EDMarketConnector.**  Report
+  any issues with them *to the developer of the plugin in question*.
 * [ATEL-EDMC](https://github.com/Intergalactic-Astronomical-Union/ATEL-EDMC/releases) - A simple EDMC plugin to automatically collect discovery data for publication by the Intergalactic Astronomical Union and EDAstro.com
 * [BGS Tally (aussig)](https://github.com/aussig/BGS-Tally) - An updated version of tezw21's plugin for helping track your BGS activity.
 * [DistanceCalc](https://github.com/Thurion/DistanceCalc) - Displays the distance to up to 3 systems.
@@ -47,9 +51,14 @@ Available plugins - Confirmed working under Python 3.7+
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
 * [Hourly Income](https://github.com/Exynom/EDMC-HourlyIncome) - Displays your hourly income.
 * [Hutton Helper](https://hot.forthemug.com) - For commanders and truckers that use the Hutton Helper website.
-* [L3-37 for EDMC](https://github.com/WaferMouse/L3-37) - Multi tool plugin for Elite: Dangerous Market Connector (EDMC).
 * [LandingPad](https://github.com/bgol/LandingPad) - Helps people to find their assigned landingpad position in starports.
 * [Red Star Eliminator](https://github.com/Thurion/EDSM-RSE-for-EDMC) (RSE) - Displays names and distances to nearby systems of interest for projects of EDSM. Originally designed to seek out unknown coordinate stars, it has branched out to include several other projects.
+
+May No Longer Work
+---
+
+* [L3-37 for EDMC](https://github.com/WaferMouse/L3-37) - Multi tool plugin for Elite: Dangerous Market Connector (EDMC).
+  [Reported not working](https://github.com/EDCD/EDMarketConnector/issues/1750).
 
 Deprecated Plugins
 ---
