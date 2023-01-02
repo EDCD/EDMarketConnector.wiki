@@ -31,29 +31,29 @@ Available plugins - Confirmed working under Python 3.7+
 * [EDMC Cargo Manifest](https://github.com/RemainNA/cargo-manifest) - displays current cargo carried by type and quantity along with total cargo capacity.
 * [EDMC CLog](https://github.com/seldonlabs/edmc_clog) - Show if a commander was reported as a combat logger.  *NB: Latest code works **only with EDMC versions greater than 3.46**, i.e. only Python 3.7 supported.* You could check out the [prior commit](https://github.com/seldonlabs/edmc_clog/commits/v0.2.0) if you want to try it under EDMC 3.46.
 * [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
-* [EDMC-FuelStatus](https://github.com/alterNERDtive/EDMC-FuelStatus) - Displays fuel levels (main tank + active reservoir).
-* [EDMC-Massacres](https://github.com/CMDR-WDX/EDMC-Massacres) - Helps you keep track of accepted Massacre-type missions.
-* [EDMCOverlay for Windows](https://github.com/inorton/EDMCOverlay) - The original EDMC Overlay, only for Windows.
-* [edmcoverlay2](https://github.com/sersorrel/edmcoverlay2) - EDMC Overlay for Linux.
-* [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
-* [EDMC_SpanshRouter](https://github.com/CMDR-Kiel42/EDMC_SpanshRouter) - Automatically copies to your clipboard the next waypoint on a route you planned using [Spansh](https://www.spansh.co.uk/plotter) Neutron Plotter.
-* [EDMC-StreamSource](https://github.com/Athanasius/EDMC-StreamSource) - Outputs status info to files for use as text sources in live streaming software such as Open Broadcaster Software (OBS), GameShow, XSplit, etc.
-* [EDMC-Telemetry](https://github.com/fasteddy516/EDMC-Telemetry) - Provides in-game status and feedback to a custom cockpit and controls that respond to in-game events.
-* [EDMC-Triumvirate](https://github.com/VAKazakov/EDMC-Triumvirate) - plugin of the Gehirn Project, developed by Close Encounters Corps for pilots of the Elite: Dangerous community. A tool with a wide range of features designed to optimize and systematize the pilots' work.
-* [EDMCJumpSpeed](https://github.com/inorton/EDMCJumpSpeed) - Shows trip distance and speed.
-* [EDMCMagpie](https://gitlab.com/flat-galaxy/mineralmagpie/edmcmagpie) - Feeds the [Mineral Magpie](http://magpie.edhits.space/) data.
-* [ED Recon](https://github.com/lekeno/edr) - Warn about dangerous commanders and help bounty or powerplay hunters to chase them.
 * [Exploration Progress](https://github.com/DlljsCodes/exploration-progress) - Allows explorer players to see their progress from one star system to another.
 * [FCMS](https://cdn.discordapp.com/attachments/715664963779297311/842402972687532062/FCMS_v0.2.1.zip) -
   A plugin to sync your Fleet Carrier data to
   [FCMS](https://fleetcarrier.space/).  NB: **Do not use the GitHub version at
   https://github.com/anthonylangsworth/FCMS!**.  It's a fork, not the
   official version.
+* [EDMC-FuelStatus](https://github.com/alterNERDtive/EDMC-FuelStatus) - Displays fuel levels (main tank + active reservoir).
 * [Hostile Interaction Tracking System](https://github.com/inorton/EDMCHits) - Gives risk assessments for ship safety upon jumping into a star system.
 * [Hourly Income](https://github.com/Exynom/EDMC-HourlyIncome) - Displays your hourly income.
 * [Hutton Helper](https://hot.forthemug.com) - For commanders and truckers that use the Hutton Helper website.
+* [EDMCJumpSpeed](https://github.com/inorton/EDMCJumpSpeed) - Shows trip distance and speed.
 * [LandingPad](https://github.com/bgol/LandingPad) - Helps people to find their assigned landingpad position in starports.
+* [EDMCMagpie](https://gitlab.com/flat-galaxy/mineralmagpie/edmcmagpie) - Feeds the [Mineral Magpie](http://magpie.edhits.space/) data.
+* [EDMC-Massacres](https://github.com/CMDR-WDX/EDMC-Massacres) - Helps you keep track of accepted Massacre-type missions.
+* [EDMCOverlay for Windows](https://github.com/inorton/EDMCOverlay) - The original EDMC Overlay, only for Windows.
+* [edmcoverlay2](https://github.com/sersorrel/edmcoverlay2) - EDMC Overlay for Linux.
+* [ED Recon](https://github.com/lekeno/edr) - Warn about dangerous commanders and help bounty or powerplay hunters to chase them.
 * [Red Star Eliminator](https://github.com/Thurion/EDSM-RSE-for-EDMC) (RSE) - Displays names and distances to nearby systems of interest for projects of EDSM. Originally designed to seek out unknown coordinate stars, it has branched out to include several other projects.
+* [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
+* [EDMC_SpanshRouter](https://github.com/CMDR-Kiel42/EDMC_SpanshRouter) - Automatically copies to your clipboard the next waypoint on a route you planned using [Spansh](https://www.spansh.co.uk/plotter) Neutron Plotter.
+* [EDMC-StreamSource](https://github.com/Athanasius/EDMC-StreamSource) - Outputs status info to files for use as text sources in live streaming software such as Open Broadcaster Software (OBS), GameShow, XSplit, etc.
+* [EDMC-Telemetry](https://github.com/fasteddy516/EDMC-Telemetry) - Provides in-game status and feedback to a custom cockpit and controls that respond to in-game events.
+* [EDMC-Triumvirate](https://github.com/VAKazakov/EDMC-Triumvirate) - plugin of the Gehirn Project, developed by Close Encounters Corps for pilots of the Elite: Dangerous community. A tool with a wide range of features designed to optimize and systematize the pilots' work.
 
 May No Longer Work
 ---
