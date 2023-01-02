@@ -25,12 +25,12 @@ Available plugins - Confirmed working under Python 3.7+
   any issues with them *to the developer of the plugin in question*.
 * [ATEL-EDMC](https://github.com/Intergalactic-Astronomical-Union/ATEL-EDMC/releases) - A simple EDMC plugin to automatically collect discovery data for publication by the Intergalactic Astronomical Union and EDAstro.com
 * [BGS Tally (aussig)](https://github.com/aussig/BGS-Tally) - An updated version of tezw21's plugin for helping track your BGS activity.
-* [DistanceCalc](https://github.com/Thurion/DistanceCalc) - Displays the distance to up to 3 systems.
 * [EDMC-Cannon](https://github.com/canonn-science/EDMC-Canonn/wiki) - keeps you up to date with Canonn News, directs you to things of interest in the game and captures data that will enable us to catalogue the mysteries of the Galaxy.
 * [edmc-chatviewer](https://github.com/WaferMouse/edmc-chatviewer/wiki) - A plugin for viewing the in-game chat.  **NB: The developer prefers you use [L3-37 for EDMC](https://github.com/WaferMouse/L3-37) instead.**
 * [EDMC Cargo Manifest](https://github.com/RemainNA/cargo-manifest) - displays current cargo carried by type and quantity along with total cargo capacity.
 * [EDMC CLog](https://github.com/seldonlabs/edmc_clog) - Show if a commander was reported as a combat logger.  *NB: Latest code works **only with EDMC versions greater than 3.46**, i.e. only Python 3.7 supported.* You could check out the [prior commit](https://github.com/seldonlabs/edmc_clog/commits/v0.2.0) if you want to try it under EDMC 3.46.
 * [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
+* [DistanceCalc](https://github.com/Thurion/DistanceCalc) - Displays the distance to up to 3 systems.
 * [Exploration Progress](https://github.com/DlljsCodes/exploration-progress) - Allows explorer players to see their progress from one star system to another.
 * [FCMS](https://cdn.discordapp.com/attachments/715664963779297311/842402972687532062/FCMS_v0.2.1.zip) -
   A plugin to sync your Fleet Carrier data to
