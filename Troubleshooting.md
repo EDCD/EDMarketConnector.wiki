@@ -463,7 +463,7 @@ EDMarketConnector.exe to run again.
 ## Application won't run under Windows 7
 
 Please read
-[our separate document about Windows 7 support](./Windows-7-Support.md).
+[our separate document about Windows 7 support](https://github.com/EDCD/EDMarketConnector/wiki/Unsupported-OSes).
 
 <!-- vim-markdown-toc Redcarpet -->
 

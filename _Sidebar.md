@@ -8,6 +8,6 @@ Contents
 * [[Troubleshooting]]
 * [[Translations]]
 * [[Running from source]]
-* [End of Windows 7 Support](Windows-7-Support)
+* [Unsupported OSes](Unsupported-OSes)
 * [[Privacy Policy]]
 * [Acknowledgements & License](Acknowledgements-&-License)
