@@ -48,17 +48,15 @@ choosing to only support the 'Live' galaxy.  In particular:
 
 The primary platform for this application is Windows 10 (any version
 currently supported by Microsoft).  It will probably also function on
-the following, but no testing is done on them: Windows 8,
-Windows 8.1, Windows 11.
+Windows 11, but no testing is performed.  As Windows 7, 8, and 8.1 are no 
+longer supported by Microsoft [we do not support them either](Windows-7-Support.md).
 
 In general **we only support this application on OS installs, and 
 configurations, that are *still* supported by their vendor**.
 
 Versions from 5.0.0 onwards do **not support Windows 7**.  See
 [Release 5.0.0 notes](https://github.com/EDCD/EDMarketConnector/releases/tag/Release%2F5.0.0).
-You might still be able to get it to work by running from source (see below),
-using Python 3.8, **but we make no guarantee that this will work, or 
-continue to work**.
+There have been some code changes that require at least Python 3.10.
 
 macOS, Linux, and possibly other platforms able to run a Python 3
 program, are supported by
