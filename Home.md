@@ -49,7 +49,8 @@ choosing to only support the 'Live' galaxy.  In particular:
 The primary platform for this application is Windows 10 (any version
 currently supported by Microsoft).  It will probably also function on
 Windows 11, but no testing is performed.  As Windows 7, 8, and 8.1 are no 
-longer supported by Microsoft [we do not support them either](Windows-7-Support.md).
+longer supported by Microsoft
+[we do not support them either](https://github.com/EDCD/EDMarketConnector/wiki/Windows-7-Support.md).
 
 In general **we only support this application on OS installs, and 
 configurations, that are *still* supported by their vendor**.
