@@ -1053,4 +1053,4 @@ If 2 this problem may or may not resolve itself in time.
 ## I see a popup when I start EDMC, or errors in the status line saying something was disabled
 
 This means that we have disabled some features of your current EDMC version due to bugs or unexpected behaviour. The
-best solution is to update the the latest version of EDMC.
+best solution is to update to the latest version of EDMC.
