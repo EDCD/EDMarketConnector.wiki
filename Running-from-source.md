@@ -164,7 +164,7 @@ All other dependencies will be handled by `pip` below.
 Choose one of the following:
 
 1. Using a zip of the latest stable source. Download and extract the
-  [latest stable source code](https://github com/EDCD/EDMarketConnector/archive/stable.zip).
+  [latest stable source code](https://github.com/EDCD/EDMarketConnector/archive/stable.zip).
 
     **NB: Some niche functionality  will not work without two files from the
     [FDevIDs repository](https://github.com/EDCD/FDevIDs), which are included 
