@@ -180,7 +180,7 @@ Choose one of the following:
   
  
 1. OR Clone and checkout the source using git:
-   1. `cd <directory you want t be the parent of the source>`
+   1. `cd <directory you want to be the parent of the source>`
    2. `git clone https://github.com/EDCD/EDMarketConnector.git`
    3. `cd EDMarketConnector`
    4. `git checkout stable`
