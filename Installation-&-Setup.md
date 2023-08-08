@@ -3,18 +3,14 @@
 ## Windows:
 
 * Requires Windows 8.1 or later, but only Windows 10 is tested.
-* Download the `.msi` package of the [latest release](https://github.com/EDCD/EDMarketConnector/releases/latest).
+* Download the `.exe` package of the [latest release](https://github.com/EDCD/EDMarketConnector/releases/latest).
 * Double-click on it to install.
 * The application should open at the end of the installation process.  Else 
   run **Elite Dangerous Market Connector** from the Start Menu or Start Screen.
 
 ## Windows in custom location, i.e. a different drive:
-* In Windows "Apps" uninstall "Elite Dangerous Market Connector".
-* At a Command Prompt type, e.g.:
-
-        msiexec /i "X:\path\to\EDMarketConnector_win_NNN.msi" INSTALLDIR="Y:\destination\EDMarketConnector"
-
-  Future updates will also be installed to this location.
+* If you are installing for the first time, you should be prompted to choose a location.
+* If you are installing an update, the only way to move the install location is to uninstall and reinstall.
 
 ## Linux with Steam Play:
 
