@@ -143,8 +143,7 @@ updated on startup and then less frequently - typically on leaving a station.
 ## Windows
 
 * Uninstall **Elite Dangerous Market Connector** from `Settings` 
-  (WinKey+`I`) > `Apps`.  NB: Registry keys will remain in place so that you 
-  retain all your settings should you re-install.
+  (WinKey+`I`) > `Apps`.  NB: Registry keys will NOT remain in place. Be sure to back up your plugins if you want to reinstall!
   
 ## Linux
 You will have installed from source, so simply delete the location you 
