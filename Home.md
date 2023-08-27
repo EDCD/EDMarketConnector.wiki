@@ -339,8 +339,8 @@ information to EDDN etc.
 
 ## If you encounter problems
 
-Please see [Troubleshooting](Troubleshooting.md), including the location of
-the [Log Files](Troubleshooting#debug-log-files).
+Please see [Troubleshooting](https://github.com/EDCD/EDMarketConnector/wiki/Troubleshooting), including the location of
+the [Log Files](https://github.com/EDCD/EDMarketConnector/wiki/Troubleshooting#debug-log-files).
 
 --- 
 Windows UI, running ED Odyssey, Dark Theme
