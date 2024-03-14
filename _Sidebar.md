@@ -11,3 +11,4 @@ Contents
 * [Unsupported OSes](Unsupported-OSes)
 * [[Privacy Policy]]
 * [Acknowledgements & License](Acknowledgements-&-License)
+* [[Code Signing and EDMC]]
