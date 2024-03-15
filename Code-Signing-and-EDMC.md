@@ -15,4 +15,4 @@ Users who inspect the installer exe file will also be able to see a digital sign
 ![image](https://github.com/EDCD/EDMarketConnector/assets/26337384/de72dc25-3f97-41bf-bb88-c07ded5b19d6)
 
 ## Opting Out
-Some users may be uncomfortable using a signed release and prefer to use unsigned releases which are pure automatic builds. These WILL BE MADE AVAILABLE on the GitHub release page for every release going forward. This will require manual updates and will not be distributed through the WinSparkle update system.
+Some users may be uncomfortable using a signed release and prefer to use unsigned releases which are pure automatic builds. We absolutely understand these concerns! These WILL BE MADE AVAILABLE on the GitHub release page for every release going forward. This will require manual updates and will not be distributed through the WinSparkle update system.
