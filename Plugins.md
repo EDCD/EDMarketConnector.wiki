@@ -46,7 +46,7 @@ Available plugins - Confirmed working under Python 3.7+
 * [EDMCMagpie](https://gitlab.com/flat-galaxy/mineralmagpie/edmcmagpie) - Feeds the [Mineral Magpie](http://magpie.edhits.space/) data.
 * [EDMC-Massacres](https://github.com/CMDR-WDX/EDMC-Massacres) - Helps you keep track of accepted Massacre-type missions.
 * [EDMCOverlay for Windows](https://github.com/inorton/EDMCOverlay) - The original EDMC Overlay, only for Windows.
-* [edmcoverlay2](https://github.com/sersorrel/edmcoverlay2) - EDMC Overlay for Linux.
+* [edmcoverlay2](https://github.com/pan-mroku/edmcoverlay2) - EDMC Overlay for Linux.
 * [ED Recon](https://github.com/lekeno/edr) - Warn about dangerous commanders and help bounty or powerplay hunters to chase them.
 * [Red Star Eliminator](https://github.com/Thurion/EDSM-RSE-for-EDMC) (RSE) - Displays names and distances to nearby systems of interest for projects of EDSM. Originally designed to seek out unknown coordinate stars, it has branched out to include several other projects.
 * [EDMC-Screenshot](https://github.com/NoFoolLikeOne/EDMC-Screenshot) - Automatically renames screenshots with System and Body name, and converts them to PNG format.
