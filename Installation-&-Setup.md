@@ -56,9 +56,9 @@ should be located at:
 
 Copy and paste the following into a Terminal app window:
 
-    mkdir -p ~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users /steamuser/Saved\ Games/Frontier\ Developments/Elite\ Dangerous
+    mkdir -p ~/.steam/steam/steamapps/compatdata/359320/pfx/drive_c/users/steamuser/Saved\ Games/Frontier\ Developments/Elite\ Dangerous
 
-and press Enter (assuming that your Steam library is in the default `~/.steam` location).
+and press Enter (assuming that your Steam library is in the default `~/.steam` location). This will ensure the directory exists, as it will create the directory if it doesn't yet exist, and does nothing if the directory already exists.
 
 Now change `Settings` > `Configuration` > `E:D journal file location` to 
 point to there.
