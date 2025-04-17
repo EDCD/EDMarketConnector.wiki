@@ -23,8 +23,9 @@ Available plugins - Confirmed working under Python 3.7+
   to python3, rather than python2.7.  Do not take it as a list of plugins that
   'definitely still work' on the latest version of EDMarketConnector.**  Report
   any issues with them *to the developer of the plugin in question*.
-* [ATEL-EDMC](https://github.com/Intergalactic-Astronomical-Union/ATEL-EDMC/releases) - A simple EDMC plugin to automatically collect discovery data for publication by the Intergalactic Astronomical Union and EDAstro.com
+
 * [BGS Tally (aussig)](https://github.com/aussig/BGS-Tally) - An updated version of tezw21's plugin for helping track your BGS activity.
+* [EDAstro](https://github.com/Silarn/EDAstro) - An updated version of ATEL-EDMC, which automatically collects discovery data for EDAstro.com 
 * [EDMC-Cannon](https://github.com/canonn-science/EDMC-Canonn/wiki) - keeps you up to date with Canonn News, directs you to things of interest in the game and captures data that will enable us to catalogue the mysteries of the Galaxy.
 * [edmc-chatviewer](https://github.com/WaferMouse/edmc-chatviewer/wiki) - A plugin for viewing the in-game chat.  **NB: The developer prefers you use [L3-37 for EDMC](https://github.com/WaferMouse/L3-37) instead.**
 * [EDMC Cargo Manifest](https://github.com/RemainNA/cargo-manifest) - displays current cargo carried by type and quantity along with total cargo capacity.
@@ -68,6 +69,7 @@ Deprecated Plugins
 Plugins that seem to have no active maintenance and might have issues under 
 the latest EDMC release:
 
+* [ATEL-EDMC](https://github.com/Intergalactic-Astronomical-Union/ATEL-EDMC/releases) - A simple EDMC plugin to automatically collect discovery data for publication by the Intergalactic Astronomical Union and EDAstro.com
 * [Habitable Zone](https://github.com/Marginal/HabZone) - Helps explorers find high-value planets.  **NB: Latest 'Release' is still for Python 2.7, but the latest code commited in github does support Python 3.7.**  [Download a zip of the github master](https://github.com/Marginal/HabZone/archive/master.zip) and install as usual, it will appear as "HabZone-master".  You'll want to remove the old `HabZone-1.20` if you already had it installed, or rename the folder to `HabZone-1.20.disabled`
 
 Available plugins - Confirmed NOT working under Python 3.7 (2020-06-29)
