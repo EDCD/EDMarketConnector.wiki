@@ -12,12 +12,17 @@
 * If you are installing for the first time, you should be prompted to choose a location.
 * If you are installing an update, the only way to move the install location is to uninstall and reinstall.
 
-## Linux with Steam Play:
+## Linux (Preferred Method)
+* EDMC is available as a FlatPak from [FlatHub](https://flathub.org/apps/io.edcd.EDMarketConnector).
+
+If FlatPak is not available or not preferred, you can also try these methods: 
+
+### Linux with Steam Play:
 
 * Follow the instructions on [running from source](https://github.com/EDCD/EDMarketConnector/wiki/Running-from-source).
 * Continue with [Setup](#Setup) below.
 
-## Linux with Wine:
+### Linux with Wine:
 
 * Follow the above instructions for Windows.
 
