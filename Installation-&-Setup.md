@@ -12,7 +12,7 @@
 * If you are installing for the first time, you should be prompted to choose a location.
 * If you are installing an update, the only way to move the install location is to uninstall and reinstall.
 
-## Linux (Preferred Method)
+## Linux
 * EDMC is available as a FlatPak from [FlatHub](https://flathub.org/apps/io.edcd.EDMarketConnector).
 
 If FlatPak is not available or not preferred, you can also try these methods: 
