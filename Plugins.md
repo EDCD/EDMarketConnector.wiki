@@ -33,9 +33,9 @@ Available plugins - Confirmed working under Python 3.7+
 * [EDMC Discord Presence](https://github.com/SayakMukhopadhyay/EDMC-Discord-Presence) - Show your current location to your friends on [Discord](https://discordapp.com/) from your user profile.
 * [DistanceCalc](https://github.com/Thurion/DistanceCalc) - Displays the distance to up to 3 systems.
 * [Exploration Progress](https://github.com/DlljsCodes/exploration-progress) - Allows explorer players to see their progress from one star system to another.
-* [FCMS](https://cdn.discordapp.com/attachments/715664963779297311/842402972687532062/FCMS_v0.2.1.zip) -
+* [FCMS](https://absolver.cloud/index.php/s/rq8ooWme8gTMB5a/download) -
   A plugin to sync your Fleet Carrier data to
-  [FCMS](https://fleetcarrier.space/).  NB: **Do not use the GitHub version at
+  [FleetCarrier.space](https://fleetcarrier.space/).  NB: **Do not use the GitHub version at
   https://github.com/anthonylangsworth/FCMS!**.  It's a fork, not the
   official version.
 * [EDMC-FuelStatus](https://github.com/alterNERDtive/EDMC-FuelStatus) - Displays fuel levels (main tank + active reservoir).
