@@ -790,6 +790,10 @@ Got to https://inara.cz/ , select 'Commander' from the top menu, then press the
 ## Error: Can't connect to EDDN
 EDMC needs to talk to eddn.edcd.io on port 4430. If you consistently receive this error check that your router or VPN configuration allows port 4430 / tcp outbound. If using a proxy add `eddn.edcd.io` to the exemption list, plus `www.edsm.net` and/or `inara.cz` if using EDSM and/or Inara integration.
 
+EDDN has had some rate limiting per source IP applied, to cope with some IPs spamming the service. It's unclear if the observed 'floods' are due to malicious activity or due to a large number of users behind Carrier-Grade NAT (CGNAT), a proxy, or VPN services, all using it simultaneously.
+
+EDDN is hosted on Hetzner. Therefore, any ASNs, IP Address ranges, countries, or other systems blocked from Hetzner systems will not be able to contact EDDN.  
+
 <!-- vim-markdown-toc Redcarpet -->
 
 <a name='error-can-39-t-connect-to-edsm'></a>
