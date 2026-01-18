@@ -17,6 +17,9 @@ plugins 'EDDN', 'EDSM' and 'Inara') should be reported to the author of
 that plugin, **not as an issue on the main EDMC project**.
 
 
+
+# THE BELOW LIST IS NOT MAINTAINED. Plugin coders are encouraged to submit working plugins to the official EDMC Plugin Registry [here](https://github.com/EDCD/EDMC-Plugin-Registry).
+
 Available plugins - Confirmed working under Python 3.7+
 --------
 **NB: This list is only 'Confirmed' from when EDMarketConnector 4.0.0 moved
