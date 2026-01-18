@@ -6,7 +6,6 @@ Contents
 * [[New user guide]]
 * [[Plugins]]
 * [[Troubleshooting]]
-* [[Translations]]
 * [[Running from source]]
 * [Unsupported OSes](Unsupported-OSes)
 * [[Privacy Policy]]
