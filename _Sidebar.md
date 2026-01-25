@@ -7,4 +7,3 @@ Contents
 * [[Plugins]]
 * [[Troubleshooting]]
 * [[Running from source]]
-* [Unsupported OSes](Unsupported-OSes)
