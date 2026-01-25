@@ -8,4 +8,3 @@ Contents
 * [[Troubleshooting]]
 * [[Running from source]]
 * [Unsupported OSes](Unsupported-OSes)
-* [[Participating in Open Betas of EDMC]]
