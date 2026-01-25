@@ -8,7 +8,4 @@ Contents
 * [[Troubleshooting]]
 * [[Running from source]]
 * [Unsupported OSes](Unsupported-OSes)
-* [[Privacy Policy]]
-* [Acknowledgements & License](Acknowledgements-&-License)
-* [[Code Signing and EDMC]]
 * [[Participating in Open Betas of EDMC]]
